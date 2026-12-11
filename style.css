@@ -259,14 +259,12 @@ nav a:hover {
     background: var(--cream);
 }
 
-.game-frame {
-    max-width: 1180px; /* 16:9 搭配 1000px 寬，高度剛好約 562px，一整個螢幕看得完 */
-    margin: 0 auto;
-    padding: 14px;
-    background: #fff;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    box-shadow: 0 12px 35px #2434470d;
+.game-frame iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    background: #202a35;
 }
 .game-frame iframe {
     display: block;
