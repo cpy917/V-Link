@@ -260,7 +260,7 @@ nav a:hover {
 }
 
 .game-frame {
-    max-width: 1000px; /* 16:9 搭配 1000px 寬，高度剛好約 562px，一整個螢幕看得完 */
+    max-width: 1180px; /* 16:9 搭配 1000px 寬，高度剛好約 562px，一整個螢幕看得完 */
     margin: 0 auto;
     padding: 14px;
     background: #fff;
