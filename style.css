@@ -260,7 +260,7 @@ nav a:hover {
 }
 
 .game-frame {
-    max-width: 1180px;
+    max-width: 1000px; /* 16:9 搭配 1000px 寬，高度剛好約 562px，一整個螢幕看得完 */
     margin: 0 auto;
     padding: 14px;
     background: #fff;
@@ -268,11 +268,10 @@ nav a:hover {
     border-radius: 10px;
     box-shadow: 0 12px 35px #2434470d;
 }
-
 .game-frame iframe {
     display: block;
     width: 100%;
-    height: 620px;
+    aspect-ratio: 16 / 9; /* 讓高度跟著寬度自動維持 16:9 比例，取代寫死的 height: 620px */
     border: 0;
     background: #202a35;
 }
@@ -320,57 +319,3 @@ footer p {
     font-size: 13px;
 }
 
-/* ===== 手機版 ===== */
-@media (max-width: 760px) {
-    .site-header {
-        height: auto;
-        min-height: 68px;
-        padding: 12px 6%;
-    }
-
-    nav {
-        gap: 15px;
-        font-size: 13px;
-    }
-
-    .hero {
-        min-height: auto;
-        padding: 60px 7%;
-    }
-
-    .hero-art {
-        display: none;
-    }
-
-    .section {
-        padding: 65px 7%;
-    }
-
-    .topic-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .game-frame iframe {
-        height: 430px;
-    }
-
-    .game-help,
-    footer {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-}
-
-@media (max-width: 420px) {
-    .topic-grid {
-        grid-template-columns: 1fr;
-    }
-
-    nav {
-        gap: 10px;
-    }
-
-    .game-frame iframe {
-        height: 350px;
-    }
-}
