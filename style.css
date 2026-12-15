@@ -1,12 +1,15 @@
-/* ===== 基本設定 ===== */
+/* ===== 遊戲風格色彩變數 ===== */
 :root {
-    --ink: #243447;
-    --muted: #68798b;
-    --blue: #347f9a;
-    --blue-dark: #245c75;
-    --mint: #cce9e3;
-    --cream: #f7f8f4;
-    --line: #dce7e5;
+    --bg-main: #0b0e11;
+    --bg-panel: #12171d;
+    --bg-elevated: #182028;
+    --ink: #f2f5f7;
+    --muted: #8b99a8;
+    --cyan: #00caca;
+    --cyan-dark: #009e9e;
+    --crimson: #e04856;
+    --line: #24303c;
+    --line-bright: #324454;
 }
 
 * {
@@ -21,8 +24,13 @@ body {
     margin: 0;
     font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
     color: var(--ink);
-    background: #fff;
-    line-height: 1.8;
+    background-color: var(--bg-main);
+    /* 極細微的 2D 座標網格底紋，無雜亂背景 */
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 40px 40px;
+    line-height: 1.75;
 }
 
 a {
@@ -32,220 +40,350 @@ a {
 
 /* ===== 導覽列 ===== */
 .site-header {
-    height: 76px;
-    padding: 0 8%;
+    height: 70px;
+    padding: 0 7%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #fff;
+    background: rgba(11, 14, 17, 0.92);
     border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .logo {
-    font-size: 25px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
     font-weight: 900;
     letter-spacing: 2px;
-    color: var(--blue-dark);
+    color: var(--ink);
 }
 
 .logo span {
-    color: #e3a64f;
+    color: var(--cyan);
+}
+
+.logo small {
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--cyan);
+    display: inline-block;
 }
 
 nav {
     display: flex;
-    gap: 34px;
-    font-size: 15px;
-    font-weight: 600;
+    gap: 32px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
 nav a {
     color: var(--muted);
+    transition: color 0.15s ease;
 }
 
 nav a:hover {
-    color: var(--blue);
+    color: var(--cyan);
+}
+
+.nav-idx {
+    font-family: "Consolas", monospace;
+    color: var(--cyan);
+    margin-right: 4px;
 }
 
 /* ===== 首頁主視覺 ===== */
 .hero {
-    min-height: 510px;
-    padding: 75px 10%;
+    min-height: 490px;
+    padding: 70px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
-    overflow: hidden;
-    background: linear-gradient(120deg, #f2f8f5 0%, #e7f2f3 58%, #dcecf0 100%);
+    gap: 48px;
+    border-bottom: 1px solid var(--line);
 }
 
 .hero-content {
     max-width: 560px;
-    position: relative;
-    z-index: 1;
 }
 
-.eyebrow {
-    margin: 0 0 12px;
-    color: var(--blue);
+.sys-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    font-family: "Consolas", monospace;
     font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1.5px;
+}
+
+.tag-badge {
+    padding: 2px 8px;
+    background: var(--cyan);
+    color: #0b0e11;
     font-weight: 800;
-    letter-spacing: 3px;
 }
 
 .hero h1 {
     margin: 0;
-    font-size: clamp(38px, 5vw, 62px);
-    line-height: 1.25;
-    letter-spacing: 1px;
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: 2px;
 }
 
 .hero h1 span {
-    color: var(--blue);
+    color: var(--cyan);
 }
 
 .hero-description {
-    max-width: 480px;
-    margin: 22px 0 30px;
+    max-width: 490px;
+    margin: 22px 0 32px;
     color: var(--muted);
-    font-size: 16px;
+    font-size: 15px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
 }
 
 .primary-button {
     display: inline-flex;
     align-items: center;
-    gap: 24px;
-    padding: 12px 23px;
-    color: #fff;
-    background: var(--blue);
-    border-radius: 5px;
-    font-weight: 700;
+    gap: 16px;
+    padding: 13px 26px;
+    color: #0b0e11;
+    background: var(--cyan);
+    font-family: "Consolas", "Microsoft JhengHei", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: 1px solid var(--cyan);
+    /* 俐落斜切角設計，取代 AI 圓角 */
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    transition: background 0.15s ease, transform 0.15s ease;
 }
 
 .primary-button:hover {
-    background: var(--blue-dark);
+    background: #ffffff;
+    border-color: #ffffff;
 }
 
-/* 以 CSS 製作的裝飾圖形，之後可替換成角色圖片 */
-.hero-art {
-    width: 330px;
-    height: 330px;
-    flex: 0 0 330px;
+.key-hint {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+kbd {
+    display: inline-block;
+    padding: 1px 6px;
+    margin: 0 2px;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    color: var(--ink);
+    background: var(--bg-elevated);
+    border: 1px solid var(--line-bright);
+}
+
+/* ===== 遊戲系統終端面板 (取代原本的圓球插圖) ===== */
+.terminal-panel {
+    width: 100%;
+    max-width: 430px;
+    background: var(--bg-panel);
+    border: 1px solid var(--line-bright);
     position: relative;
-    display: grid;
-    place-items: center;
 }
 
-.planet {
-    width: 180px;
-    height: 180px;
-    display: grid;
-    place-items: center;
-    border-radius: 42% 58% 58% 42% / 48% 42% 58% 52%;
-    background: linear-gradient(145deg, #75c9bd, #438ca8);
-    color: #fff;
-    font-size: 76px;
-    font-weight: 900;
-    box-shadow: 0 22px 45px #5b9da344;
-}
-
-.orbit {
+/* 四角定位準星裝飾 */
+.terminal-panel::before {
+    content: "";
     position: absolute;
-    border: 1px solid #78aeb3;
-    border-radius: 50%;
-    transform: rotate(-25deg);
+    top: -1px;
+    left: -1px;
+    width: 12px;
+    height: 12px;
+    border-top: 2px solid var(--cyan);
+    border-left: 2px solid var(--cyan);
 }
 
-.orbit-one {
-    width: 290px;
-    height: 125px;
-}
-
-.orbit-two {
-    width: 250px;
-    height: 300px;
-    transform: rotate(45deg);
-    border-color: #b1d4cd;
-}
-
-.spark {
+.terminal-panel::after {
+    content: "";
     position: absolute;
-    color: #d99d43;
-    font-size: 35px;
+    bottom: -1px;
+    right: -1px;
+    width: 12px;
+    height: 12px;
+    border-bottom: 2px solid var(--crimson);
+    border-right: 2px solid var(--crimson);
 }
 
-.spark-one {
-    top: 25px;
-    right: 35px;
+.terminal-header {
+    padding: 10px 16px;
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
 }
 
-.spark-two {
-    bottom: 30px;
-    left: 22px;
-    font-size: 28px;
+.terminal-title {
+    color: var(--muted);
+    letter-spacing: 1px;
 }
 
-.small-dot {
-    position: absolute;
-    top: 60px;
-    left: 35px;
-    width: 13px;
-    height: 13px;
-    background: #e3a64f;
-    border-radius: 50%;
+.terminal-status {
+    color: var(--cyan);
+    font-weight: 700;
 }
 
-/* ===== 共用區塊 ===== */
+.terminal-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.module-row {
+    padding: 10px 12px;
+    background: var(--bg-main);
+    border: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.mod-code {
+    font-family: "Consolas", monospace;
+    color: var(--cyan);
+    font-size: 12px;
+}
+
+.mod-name {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.mod-state {
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    padding: 2px 6px;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+}
+
+.terminal-footer-bar {
+    margin-top: 6px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    justify-content: space-between;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* ===== 關於遊戲區塊 ===== */
 .section {
-    padding: 85px 10%;
+    padding: 80px 8%;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 35px;
+    margin-bottom: 42px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    font-family: "Consolas", monospace;
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
 }
 
 .section-heading h2 {
     margin: 0;
-    font-size: 34px;
-    letter-spacing: 1px;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
 }
 
 .section-heading > p:last-child {
     color: var(--muted);
+    font-size: 15px;
 }
 
 .about-text {
-    max-width: 790px;
-    margin: 0 auto 38px;
-    text-align: center;
+    max-width: 720px;
+    margin: 16px auto 0;
     color: var(--muted);
+    font-size: 15px;
 }
 
 .topic-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
+    gap: 18px;
 }
 
 .topic-card {
-    min-height: 165px;
-    padding: 22px;
+    padding: 24px;
+    background: var(--bg-panel);
     border: 1px solid var(--line);
-    border-radius: 9px;
-    background: #fff;
+    border-top: 2px solid var(--line-bright);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.topic-card:hover {
+    border-color: var(--cyan);
+    border-top-color: var(--cyan);
+    transform: translateY(-2px);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .topic-number {
-    color: #d59b48;
-    font-size: 13px;
-    font-weight: 800;
+    font-family: "Consolas", monospace;
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
     letter-spacing: 1px;
 }
 
+.corner-mark {
+    width: 6px;
+    height: 6px;
+    background: var(--crimson);
+}
+
 .topic-card h3 {
-    margin: 8px 0 3px;
-    font-size: 21px;
+    margin: 12px 0 8px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
 .topic-card p {
@@ -254,16 +392,35 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* ===== 遊戲區 ===== */
+/* ===== 遊戲遊玩區 ===== */
 .play-section {
-    background: var(--cream);
-    padding: 40px 5%; /* 縮小上下留白，讓遊戲區在視窗內更完整 */
+    background: var(--bg-panel);
+    border-top: 1px solid var(--line);
+    padding: 55px 5% 70px;
 }
 
 .game-frame {
     width: 100%;
-    max-width: min(1120px, calc((100vh - 140px) * 16 / 9)); /* 關鍵：高度超過視窗時自動等比例縮小寬度 */
-    margin: 0 auto; /* 水平置中 */
+    max-width: min(1120px, calc((100vh - 165px) * 16 / 9));
+    margin: 0 auto;
+    background: var(--bg-main);
+    border: 1px solid var(--line-bright);
+}
+
+.frame-topbar {
+    padding: 8px 14px;
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.frame-topbar span:first-child {
+    color: var(--cyan);
+    font-weight: 700;
 }
 
 .game-frame iframe {
@@ -271,8 +428,7 @@ nav a:hover {
     width: 100%;
     aspect-ratio: 16 / 9;
     border: 0;
-    border-radius: 8px;
-    background: #202a35;
+    background: #000;
 }
 
 .game-help {
@@ -280,41 +436,65 @@ nav a:hover {
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-    padding: 12px 5px 2px;
+    padding: 10px 14px;
+    background: var(--bg-elevated);
+    border-top: 1px solid var(--line);
     color: var(--muted);
     font-size: 13px;
 }
 
-.game-help a {
-    flex-shrink: 0;
-    color: var(--blue);
+#fullscreen-btn {
+    padding: 6px 14px;
+    background: transparent;
+    color: var(--cyan);
+    border: 1px solid var(--cyan);
+    font-family: "Microsoft JhengHei", sans-serif;
+    font-size: 13px;
     font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
 }
 
-code {
-    padding: 2px 5px;
-    background: #eef3f2;
-    border-radius: 3px;
+#fullscreen-btn:hover {
+    background: var(--cyan);
+    color: #0b0e11;
 }
 
 /* ===== 頁尾 ===== */
 footer {
-    min-height: 100px;
-    padding: 22px 8%;
+    min-height: 84px;
+    padding: 20px 7%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
+    background: var(--bg-main);
     border-top: 1px solid var(--line);
 }
 
 .footer-logo {
-    font-size: 20px;
+    font-size: 18px;
 }
 
 footer p {
     margin: 0;
+    font-family: "Consolas", "Microsoft JhengHei", sans-serif;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
+    letter-spacing: 1px;
 }
 
+/* ===== 平板與窄螢幕適應 ===== */
+@media (max-width: 960px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .terminal-panel {
+        max-width: 100%;
+    }
+    .topic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

@@ -3,81 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>V-Link｜數位學習冒險</title>
+    <title>V-Link｜數位學習解謎冒險</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="site-header">
-        <a class="logo" href="#home">V<span>-</span>LINK</a>
+        <a class="logo" href="#home">
+            <span class="status-dot"></span>V<span>-</span>LINK <small>// SYS.2D</small>
+        </a>
         <nav aria-label="主要導覽">
-            <a href="#about">遊戲介紹</a>
-            <a href="#play">開始遊戲</a>
+            <a href="#about"><span class="nav-idx">01</span> 系統檔案</a>
+            <a href="#play"><span class="nav-idx">02</span> 啟動連線</a>
         </nav>
     </header>
 
     <main>
         <section class="hero" id="home">
             <div class="hero-content">
-                <p class="eyebrow">DIGITAL LEARNING ADVENTURE</p>
-                <h1>探索數位學習的<br><span>無限可能</span></h1>
+                <div class="sys-tag">
+                    <span class="tag-badge">BUILD v1.0</span>
+                    <span>DIGITAL LEARNING ADVENTURE</span>
+                </div>
+                <h1>探索數位學習的<br><span>核心邏輯</span></h1>
                 <p class="hero-description">
-                    跟著 V-Link 一起展開冒險，在探索與挑戰中認識數位學習的不同領域。
+                    登入 V-Link 虛擬空間，穿梭於程式、設計、管理與教育四大模組之間，解開隱藏在數位世界中的關卡謎題。
                 </p>
-                <a class="primary-button" href="#play">進入遊戲 <span aria-hidden="true">→</span></a>
+                <div class="hero-actions">
+                    <a class="primary-button" href="#play">
+                        <span>START GAME // 進入遊戲</span>
+                        <span class="arrow" aria-hidden="true">→</span>
+                    </a>
+                    <span class="key-hint">操作提示：<kbd>A</kbd><kbd>D</kbd> 移動 ／ <kbd>E</kbd><kbd>F</kbd> 互動</span>
+                </div>
             </div>
-            <div class="hero-art" aria-hidden="true">
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-                <div class="planet">V</div>
-                <div class="spark spark-one">✦</div>
-                <div class="spark spark-two">✧</div>
-                <div class="small-dot"></div>
+
+            <!-- 替換原本的 AI 圓球，改為遊戲風格的系統終端狀態面板 -->
+            <div class="terminal-panel" aria-hidden="true">
+                <div class="terminal-header">
+                    <span class="terminal-title">V-LINK // SECTOR_MAP</span>
+                    <span class="terminal-status">ONLINE</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="module-row">
+                        <span class="mod-code">[MOD_01]</span>
+                        <span class="mod-name">PROGRAMMING // 程式</span>
+                        <span class="mod-state active">READY</span>
+                    </div>
+                    <div class="module-row">
+                        <span class="mod-code">[MOD_02]</span>
+                        <span class="mod-name">DESIGN // 設計</span>
+                        <span class="mod-state active">READY</span>
+                    </div>
+                    <div class="module-row">
+                        <span class="mod-code">[MOD_03]</span>
+                        <span class="mod-name">MANAGEMENT // 管理</span>
+                        <span class="mod-state active">READY</span>
+                    </div>
+                    <div class="module-row">
+                        <span class="mod-code">[MOD_04]</span>
+                        <span class="mod-name">EDUCATION // 教育</span>
+                        <span class="mod-state active">READY</span>
+                    </div>
+                    <div class="terminal-footer-bar">
+                        <span>RES: 1120×630 (16:9)</span>
+                        <span>ENGINE: UNITY 2D</span>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section class="about section" id="about">
             <div class="section-heading">
-                <p class="eyebrow">ABOUT THE GAME</p>
+                <p class="eyebrow">// ARCHIVE_DATA</p>
                 <h2>關於 V-Link</h2>
+                <p class="about-text">
+                    V-Link 是一款以「數位學習設計與管理」為主題的 2D 橫向卷軸解謎遊戲。
+                    玩家將在虛擬導覽員的引導下，透過機關解謎體驗四大專業領域的運作思維。
+                </p>
             </div>
-            <p class="about-text">
-                V-Link 是一款以數位學習設計與管理為主題的探索遊戲。
-                玩家將透過關卡任務，接觸程式、設計、管理與教育等不同面向，
-                在遊玩過程中認識數位學習相關知識。
-            </p>
+
             <div class="topic-grid">
                 <article class="topic-card">
-                    <span class="topic-number">01</span>
+                    <div class="card-top">
+                        <span class="topic-number">SECTOR // 01</span>
+                        <span class="corner-mark"></span>
+                    </div>
                     <h3>程式</h3>
-                    <p>認識程式邏輯與互動設計。</p>
+                    <p>拆解邏輯判斷與互動事件觸發，理解系統背後的運作規則。</p>
                 </article>
                 <article class="topic-card">
-                    <span class="topic-number">02</span>
+                    <div class="card-top">
+                        <span class="topic-number">SECTOR // 02</span>
+                        <span class="corner-mark"></span>
+                    </div>
                     <h3>設計</h3>
-                    <p>探索視覺呈現與使用者體驗。</p>
+                    <p>探索介面佈局、視覺引導與使用者體驗的平衡法則。</p>
                 </article>
                 <article class="topic-card">
-                    <span class="topic-number">03</span>
+                    <div class="card-top">
+                        <span class="topic-number">SECTOR // 03</span>
+                        <span class="corner-mark"></span>
+                    </div>
                     <h3>管理</h3>
-                    <p>了解規劃、組織與專案執行。</p>
+                    <p>掌握資源配置、時程規劃與團隊專案執行的關鍵節點。</p>
                 </article>
                 <article class="topic-card">
-                    <span class="topic-number">04</span>
+                    <div class="card-top">
+                        <span class="topic-number">SECTOR // 04</span>
+                        <span class="corner-mark"></span>
+                    </div>
                     <h3>教育</h3>
-                    <p>思考教學設計與學習應用。</p>
+                    <p>思考數位教材設計、學習動機與知識傳遞的實際應用。</p>
                 </article>
             </div>
         </section>
 
         <section class="play-section section" id="play">
             <div class="section-heading">
-                <p class="eyebrow">LET'S PLAY</p>
+                <p class="eyebrow">// EXECUTION_VIEWPORT</p>
                 <h2>開始冒險</h2>
-                <p>準備好了嗎？點擊下方遊戲畫面開始體驗。</p>
+                <p>點擊遊戲畫面即可取得鍵盤控制權，建議切換全螢幕獲得最佳體驗。</p>
             </div>
 
             <div class="game-frame">
-                <!-- 將 Unity WebGL 輸出資料夾完整放進 game 資料夾 -->
+                <div class="frame-topbar">
+                    <span>● V-LINK_WEBGL.EXE</span>
+                    <span>16:9 ADAPTIVE VIEWPORT</span>
+                </div>
                 <iframe
                     src="game/index.html"
                     title="V-Link Unity WebGL 遊戲"
@@ -85,11 +137,8 @@
                     allowfullscreen>
                 </iframe>
                 <div class="game-help">
-                    <span>建議使用電腦瀏覽器遊玩以獲得最佳體驗。</span>
-                    <div>
-                        <button type="button" id="fullscreen-btn" style="margin-right: 12px; padding: 4px 10px; background: var(--blue); color: #fff; border: 0; border-radius: 4px; font-weight: 700; cursor: pointer;">全螢幕遊玩 ⛶</button>
-                        <a href="game/index.html" target="_blank" rel="noopener">在新分頁開啟遊戲 ↗</a>
-                    </div>
+                    <span>提示：若按鍵無反應，請先用滑鼠點擊一次遊戲畫面。</span>
+                    <button type="button" id="fullscreen-btn">全螢幕遊玩 ⛶</button>
                 </div>
             </div>
         </section>
@@ -97,17 +146,16 @@
 
     <footer>
         <a class="logo footer-logo" href="#home">V<span>-</span>LINK</a>
-        <p>© V-Link 數位學習冒險｜畢業專題展示網站</p>
+        <p>© V-LINK 數位學習冒險 // 畢業專題展示系統</p>
     </footer>
-    <!-- 在 </body> 結束標籤前加上這段控制全螢幕的腳本 -->
-<!-- 在 </body> 結束標籤前加上這段控制全螢幕的腳本 -->
-<script>
-    document.getElementById('fullscreen-btn').addEventListener('click', function () {
-        const iframe = document.querySelector('.game-frame iframe');
-        if (iframe.requestFullscreen) {
-            iframe.requestFullscreen();
-        }
-    });
-</script>
+
+    <script>
+        document.getElementById('fullscreen-btn').addEventListener('click', function () {
+            const iframe = document.querySelector('.game-frame iframe');
+            if (iframe.requestFullscreen) {
+                iframe.requestFullscreen();
+            }
+        });
+    </script>
 </body>
 </html>
