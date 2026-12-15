@@ -257,6 +257,13 @@ nav a:hover {
 /* ===== 遊戲區 ===== */
 .play-section {
     background: var(--cream);
+    padding: 40px 5%; /* 縮小上下留白，讓遊戲區在視窗內更完整 */
+}
+
+.game-frame {
+    width: 100%;
+    max-width: min(1120px, calc((100vh - 140px) * 16 / 9)); /* 關鍵：高度超過視窗時自動等比例縮小寬度 */
+    margin: 0 auto; /* 水平置中 */
 }
 
 .game-frame iframe {
@@ -264,13 +271,7 @@ nav a:hover {
     width: 100%;
     aspect-ratio: 16 / 9;
     border: 0;
-    background: #202a35;
-}
-.game-frame iframe {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9; /* 讓高度跟著寬度自動維持 16:9 比例，取代寫死的 height: 620px */
-    border: 0;
+    border-radius: 8px;
     background: #202a35;
 }
 

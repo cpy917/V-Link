@@ -85,8 +85,11 @@
                     allowfullscreen>
                 </iframe>
                 <div class="game-help">
-                    <span>遊戲尚未載入？請確認 Unity WebGL 檔案已放入 <code>game</code> 資料夾。</span>
-                    <a href="game/index.html" target="_blank" rel="noopener">在新分頁開啟遊戲 ↗</a>
+                    <span>建議使用電腦瀏覽器遊玩以獲得最佳體驗。</span>
+                    <div>
+                        <button type="button" id="fullscreen-btn" style="margin-right: 12px; padding: 4px 10px; background: var(--blue); color: #fff; border: 0; border-radius: 4px; font-weight: 700; cursor: pointer;">全螢幕遊玩 ⛶</button>
+                        <a href="game/index.html" target="_blank" rel="noopener">在新分頁開啟遊戲 ↗</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -96,5 +99,15 @@
         <a class="logo footer-logo" href="#home">V<span>-</span>LINK</a>
         <p>© V-Link 數位學習冒險｜畢業專題展示網站</p>
     </footer>
+    <!-- 在 </body> 結束標籤前加上這段控制全螢幕的腳本 -->
+    <!-- 在 </body> 結束標籤前加上這段控制全螢幕的腳本 -->
+    <script>
+        document.getElementById('fullscreen-btn').addEventListener('click', function () {
+            const iframe = document.querySelector('.game-frame iframe');
+            if (iframe.requestFullscreen) {
+                iframe.requestFullscreen();
+            }
+        });
+    </script>
 </body>
 </html>
