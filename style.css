@@ -200,7 +200,7 @@ nav a:hover {
     color: var(--text-muted);
 }
 
-/* ===== 右側：遊戲特色一覽視窗面板 ===== */
+/* ===== 右側：作品核心設計視窗面板 ===== */
 .window-panel {
     width: 100%;
     max-width: 440px;
@@ -304,7 +304,7 @@ nav a:hover {
 
 .section-heading {
     text-align: center;
-    margin-bottom: 42px;
+    margin-bottom: 36px;
 }
 
 .section-eyebrow {
@@ -328,32 +328,29 @@ nav a:hover {
     font-size: 15px;
 }
 
-/* ===== 遊戲介紹（設計初衷 → 核心體驗 因果連接框） ===== */
+/* ===== 故事背景與互動式關卡瀏覽器 ===== */
 .about {
     background: var(--bg-card);
     border-bottom: 2px solid var(--line-border);
 }
 
-.concept-bridge {
+.intro-banner {
+    max-width: 1040px;
+    margin: 0 auto 32px;
+    padding: 22px 28px;
+    background: var(--bg-warm);
+    border: 2px solid var(--cocoa-ink);
+    border-radius: 14px;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     gap: 24px;
     align-items: center;
-    margin-bottom: 36px;
 }
 
-.bridge-box {
-    height: 100%;
-    padding: 28px 30px;
-    background: var(--bg-warm);
-    border: 2px solid var(--cocoa-ink);
-    border-radius: 16px;
-}
-
-.bridge-label {
+.en-zh-tag {
     display: inline-block;
     padding: 2px 10px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
     font-size: 11px;
     font-weight: 900;
     letter-spacing: 1px;
@@ -363,79 +360,162 @@ nav a:hover {
     border-radius: 5px;
 }
 
-.bridge-box h3 {
-    margin: 0 0 10px;
-    font-size: 20px;
-    font-weight: 900;
-}
-
-.bridge-box p {
+.intro-col p {
     margin: 0;
     font-size: 14.5px;
     color: var(--text-muted);
 }
 
-.bridge-arrow {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
+.intro-divider {
+    width: 2px;
+    height: 100%;
+    min-height: 54px;
+    border-left: 2px dashed var(--line-border);
+}
+
+.stage-explorer {
+    max-width: 1040px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.stage-tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.stage-tab {
+    width: 100%;
+    padding: 16px 20px;
+    text-align: left;
+    background: var(--bg-warm);
+    color: var(--cocoa-ink);
+    border: 2px solid var(--line-border);
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s ease;
+}
+
+.stage-tab:hover {
+    border-color: var(--cocoa-ink);
+    background: var(--yellow-tint);
+}
+
+.stage-tab.active {
     background: var(--morandi-red);
     color: #fff;
-    border: 2px solid var(--cocoa-ink);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
+    border-color: var(--cocoa-ink);
+    box-shadow: 4px 4px 0 var(--cocoa-ink);
+    transform: translateX(4px);
+}
+
+.tab-num {
+    display: block;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    opacity: 0.85;
+    margin-bottom: 2px;
+}
+
+.stage-tab strong {
+    font-size: 16px;
     font-weight: 900;
 }
 
-.topic-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-}
-
-.topic-card {
-    padding: 22px 20px;
+.stage-display {
     background: var(--bg-warm);
-    border: 2px solid var(--cocoa-ink);
-    border-radius: 14px;
-    box-shadow: 0 4px 0 var(--line-border);
+    border: 2.5px solid var(--cocoa-ink);
+    border-radius: 16px;
+    padding: 28px 32px;
+    box-shadow: 6px 6px 0 var(--line-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
-.card-head {
+.stage-panel {
+    display: none;
+    animation: fadeIn 0.2s ease;
+}
+
+.stage-panel.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.stage-header {
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 2px dashed var(--line-border);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.topic-num {
+.scene-badge {
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: 800;
+    background: var(--yellow-tint);
+    color: var(--cocoa-ink);
+    border: 1.5px solid var(--cocoa-ink);
+    border-radius: 999px;
+}
+
+.stage-header h3 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.stage-specs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.spec-row {
+    padding: 13px 18px;
+    background: var(--bg-card);
+    border: 1.5px solid var(--line-border);
+    border-radius: 10px;
+}
+
+.spec-row.highlight-spec {
+    background: var(--red-tint);
+    border-color: var(--morandi-red);
+}
+
+.spec-label {
+    display: block;
     font-size: 11px;
     font-weight: 900;
-    color: var(--morandi-red);
     letter-spacing: 1px;
+    color: var(--morandi-red);
+    margin-bottom: 4px;
 }
 
-.card-svg {
-    width: 20px;
-    height: 20px;
-    color: var(--cocoa-ink);
-}
-
-.topic-card h3 {
-    margin: 0 0 8px;
-    font-size: 19px;
-    font-weight: 900;
-}
-
-.topic-card p {
+.spec-row p {
     margin: 0;
-    font-size: 14px;
-    color: var(--text-muted);
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--cocoa-ink);
+    line-height: 1.65;
 }
 
-/* ===== 角色介紹區塊 ===== */
+/* ===== 角色介紹與專題整合呈現 ===== */
 .characters {
     background: var(--bg-warm);
     border-bottom: 2px solid var(--line-border);
@@ -446,7 +526,7 @@ nav a:hover {
     grid-template-columns: repeat(2, 1fr);
     gap: 28px;
     max-width: 1040px;
-    margin: 0 auto;
+    margin: 0 auto 28px;
 }
 
 .char-card {
@@ -490,8 +570,9 @@ nav a:hover {
 .char-role {
     display: inline-block;
     padding: 2px 10px;
-    font-size: 12px;
-    font-weight: 800;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
     border: 1.5px solid var(--cocoa-ink);
     border-radius: 6px;
     margin-bottom: 6px;
@@ -530,6 +611,52 @@ nav a:hover {
 
 .char-traits li + li {
     margin-top: 4px;
+}
+
+/* 專題三大成果整合條 */
+.deliverables-strip {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 20px 26px;
+    background: var(--bg-card);
+    border: 2px solid var(--cocoa-ink);
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.deliv-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.deliv-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--yellow-tint);
+    border: 1.5px solid var(--cocoa-ink);
+    color: var(--cocoa-ink);
+    font-size: 13px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.deliv-item strong {
+    display: block;
+    font-size: 14.5px;
+    color: var(--cocoa-ink);
+}
+
+.deliv-item p {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--text-muted);
 }
 
 /* ===== 遊戲遊玩區 ===== */
@@ -672,17 +799,24 @@ footer p {
     .window-panel {
         max-width: 100%;
     }
-    .concept-bridge {
+    .intro-banner {
         grid-template-columns: 1fr;
     }
-    .bridge-arrow {
-        transform: rotate(90deg);
-        margin: 0 auto;
+    .intro-divider {
+        width: 100%;
+        height: 2px;
+        min-height: 0;
+        border-left: 0;
+        border-top: 2px dashed var(--line-border);
     }
-    .topic-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .stage-explorer {
+        grid-template-columns: 1fr;
     }
-    .char-grid {
+    .stage-tab.active {
+        transform: none;
+    }
+    .char-grid,
+    .deliverables-strip {
         grid-template-columns: 1fr;
     }
 }

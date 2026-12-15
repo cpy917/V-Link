@@ -11,8 +11,8 @@
     <header class="floating-nav">
         <a class="logo" href="#home">V<span>-</span>Link <small>數位系</small></a>
         <nav aria-label="主要導覽">
-            <a href="#about">遊戲介紹</a>
-            <a href="#characters">角色介紹</a>
+            <a href="#about">故事與關卡</a>
+            <a href="#characters">角色與專題</a>
             <a href="#play" class="nav-cta">開始遊玩</a>
         </nav>
     </header>
@@ -23,24 +23,24 @@
             <div class="hero-content">
                 <span class="dept-tag">國立嘉義大學 數位學習設計與管理學系｜畢業專題</span>
                 <h1>V<span>-</span>Link 數位系</h1>
-                <p class="hero-subtitle">走進數位系工作室，用解謎體驗四大學習領域</p>
+                <p class="hero-subtitle">開學前的四項系館試煉，用實作解謎認識數位系</p>
                 <p class="hero-description">
-                    結合 2D 橫向卷軸探索與模擬實作關卡，扮演主角「滴寶」在導覽員「皮克西雅」的帶領下，穿梭於攝影棚、電腦教室與專案會議室，解開程式、設計、管理與教育的實戰任務。
+                    一封出現在宿舍的神祕紙條，將新生「滴寶」傳送進教育館！在熱愛寫程式與畫畫的系排一助手「皮克西雅」陪伴下，走進攝影棚、404 電腦教室、系學會教室與走廊，親手體驗視覺設計、程式設計、人力管理與教育設計的實戰任務。
                 </p>
                 <div class="hero-actions">
                     <a class="primary-btn" href="#play">立即啟動遊戲 →</a>
-                    <a class="secondary-btn" href="#about">了解遊戲內容</a>
+                    <a class="secondary-btn" href="#about">瀏覽四關設計</a>
                 </div>
                 <p class="platform-badge">※ 本作品為電腦桌機版網頁遊戲，需使用實體鍵盤操作</p>
             </div>
 
-            <!-- 右側改為「遊戲特色亮點」（不再與下方的四大領域重複） -->
+            <!-- 右側：遊戲核心特色視窗面板 -->
             <div class="window-panel">
                 <div class="window-topbar">
                     <div class="window-dots">
                         <span></span><span></span><span></span>
                     </div>
-                    <span class="window-title">GAME_OVERVIEW // 遊戲特色一覽</span>
+                    <span class="window-title">GAME_FEATURES // 作品核心設計</span>
                 </div>
                 <div class="window-body">
                     <div class="feature-row">
@@ -48,8 +48,8 @@
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
                         </div>
                         <div class="feat-text">
-                            <strong>2D 橫向卷軸探索</strong>
-                            <p>自由穿梭於系館走廊、攝影棚與電腦教室之間尋找線索</p>
+                            <strong>一場景一任務，節奏明快</strong>
+                            <p>四個系館代表場景各自對應獨立主題挑戰，不需繁瑣來回找線索</p>
                         </div>
                     </div>
 
@@ -58,8 +58,8 @@
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
                         </div>
                         <div class="feat-text">
-                            <strong>模擬工具實作解謎</strong>
-                            <p>親手操作修圖調色面板、網頁語法編輯器與分工排程表</p>
+                            <strong>即時視覺回饋與雙難度設計</strong>
+                            <p>操作滑桿、程式碼與拖曳面板即時預覽結果，並提供零基礎友善的簡單模式</p>
                         </div>
                     </div>
 
@@ -68,85 +68,157 @@
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
                         </div>
                         <div class="feat-text">
-                            <strong>雙角色劇情引導</strong>
-                            <p>透過對話互動與任務面板提示，循序漸進完成關卡成就</p>
+                            <strong>故事驅動式學習與職涯連結</strong>
+                            <p>以新生入學試煉串聯全作，破關後揭示四大專業領域對應的未來發展方向</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 遊戲介紹（重整左右因果邏輯，視覺上用連接箭頭串起） -->
+        <!-- 故事背景與互動式關卡瀏覽器 -->
         <section class="about section" id="about">
             <div class="section-heading">
-                <span class="section-eyebrow">ABOUT THE GAME</span>
-                <h2>關於《V-Link 數位系》</h2>
+                <span class="section-eyebrow">STORY & STAGES</span>
+                <h2>故事開端與關卡設計</h2>
             </div>
 
-            <!-- 左右關聯明確的「設計初衷 → 遊戲體驗」對照框 -->
-            <div class="concept-bridge">
-                <div class="bridge-box">
-                    <span class="bridge-label">設計初衷 // WHY</span>
-                    <h3>打破對「數位系」的抽象印象</h3>
+            <!-- 序章故事與設計初衷 -->
+            <div class="intro-banner">
+                <div class="intro-col">
+                    <span class="en-zh-tag">PROLOGUE // 故事序章</span>
                     <p>
-                        許多人聽到「數位學習設計與管理學系」，往往不確定我們究竟在學什麼。與其用生硬的文字簡介說明，我們決定把系上課程變成可以親自走進去體驗的遊戲關卡。
+                        「很多人常問：你們系什麼都學，到底在做什麼？」宿舍裡的一張神祕紙條發出光芒，將新生<strong>滴寶</strong>傳送至教育館，必須在開學前完成四項實務試煉，提前適應數位系的生存環境。
                     </p>
                 </div>
-
-                <div class="bridge-arrow" aria-hidden="true">→</div>
-
-                <div class="bridge-box">
-                    <span class="bridge-label">核心體驗 // HOW</span>
-                    <h3>在情境任務中動手解決問題</h3>
+                <div class="intro-divider"></div>
+                <div class="intro-col">
+                    <span class="en-zh-tag">GAMEPLAY // 關卡機制</span>
                     <p>
-                        玩家將進入攝影棚、電腦教室與會議室等主題場景，透過調查線索、調整影像參數、排錯程式碼與規劃團隊分工，在解謎過程中自然理解四大領域的運作方式。
+                        全作包含 <strong>4 個獨立場景關卡</strong>，將「設計、程式、管理、教育」四大核心能力轉化為可即時互動的操作面板。點擊下方分頁查看各關任務內容：
                     </p>
                 </div>
             </div>
 
-            <!-- 四大領域詳細卡片 -->
-            <div class="topic-grid">
-                <article class="topic-card">
-                    <div class="card-head">
-                        <span class="topic-num">01 / PROGRAMMING</span>
-                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            <!-- 互動式關卡切換面板（完全依據企畫書第五節實作內容） -->
+            <div class="stage-explorer">
+                <div class="stage-tabs" role="tablist" aria-label="關卡選擇">
+                    <button type="button" class="stage-tab active" data-stage="1">
+                        <span class="tab-num">STAGE 01</span>
+                        <strong>攝影棚｜視覺設計</strong>
+                    </button>
+                    <button type="button" class="stage-tab" data-stage="2">
+                        <span class="tab-num">STAGE 02</span>
+                        <strong>404電腦教室｜程式設計</strong>
+                    </button>
+                    <button type="button" class="stage-tab" data-stage="3">
+                        <span class="tab-num">STAGE 03</span>
+                        <strong>系學會教室｜人力管理</strong>
+                    </button>
+                    <button type="button" class="stage-tab" data-stage="4">
+                        <span class="tab-num">STAGE 04</span>
+                        <strong>走廊（志工隊）｜教育設計</strong>
+                    </button>
+                </div>
+
+                <div class="stage-display">
+                    <!-- 關卡 1 -->
+                    <div class="stage-panel active" id="stage-1">
+                        <div class="stage-header">
+                            <span class="scene-badge">場景：教育館攝影棚</span>
+                            <h3>關卡 01：視覺設計</h3>
+                        </div>
+                        <div class="stage-specs">
+                            <div class="spec-row">
+                                <span class="spec-label">LEARNING // 學習內容</span>
+                                <p>光影配置、氛圍營造、靜態影像視覺表現</p>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">MECHANIC // 兩階段實作任務</span>
+                                <p><strong>前期棚拍打光：</strong>調整光源位置、強度與色溫，營造「溫暖明亮」的宣傳海報；<br><strong>後期影像調色：</strong>控制曝光、對比、色溫與暗角滑桿，塑造「陰森懸疑」的戲劇張力。</p>
+                            </div>
+                            <div class="spec-row highlight-spec">
+                                <span class="spec-label">CORE EXPERIENCE // 核心體驗</span>
+                                <p><strong>色彩感知與表達</strong> — 體會設計並非單純追求好看，而是依據想傳達的訊息做出精準的視覺調控。</p>
+                            </div>
+                        </div>
                     </div>
-                    <h3>程式</h3>
-                    <p>進入電腦教室檢視程式碼結構與版面邏輯，透過修改參數與事件觸發解決系統問題。</p>
-                </article>
-                <article class="topic-card">
-                    <div class="card-head">
-                        <span class="topic-num">02 / DESIGN</span>
-                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+
+                    <!-- 關卡 2 -->
+                    <div class="stage-panel" id="stage-2">
+                        <div class="stage-header">
+                            <span class="scene-badge">場景：404 電腦教室</span>
+                            <h3>關卡 02：程式設計</h3>
+                        </div>
+                        <div class="stage-specs">
+                            <div class="spec-row">
+                                <span class="spec-label">LEARNING // 學習內容</span>
+                                <p>HTML 網頁標籤結構、CSS 視覺樣式邏輯</p>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">MECHANIC // 兩階段實作任務</span>
+                                <p><strong>網頁結構修復：</strong>對照完整檔案與 Tips 提示補全缺漏 HTML 標籤（內建「簡單版選填」與「手動輸入」雙模式），右側預覽視窗即時渲染修復畫面；<br><strong>CSS 色彩自訂：</strong>修復完成後解鎖調色盤，即時替換網頁配色。</p>
+                            </div>
+                            <div class="spec-row highlight-spec">
+                                <span class="spec-label">CORE EXPERIENCE // 核心體驗</span>
+                                <p><strong>邏輯與結構思考</strong> — 透過即時渲染回饋，降低初學者對程式碼的排斥感並理解網頁建構邏輯。</p>
+                            </div>
+                        </div>
                     </div>
-                    <h3>設計</h3>
-                    <p>在攝影棚與後製面板中調整曝光、對比與色調，體驗視覺傳達與使用者體驗的設計思維。</p>
-                </article>
-                <article class="topic-card">
-                    <div class="card-head">
-                        <span class="topic-num">03 / MANAGEMENT</span>
-                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+
+                    <!-- 關卡 3 -->
+                    <div class="stage-panel" id="stage-3">
+                        <div class="stage-header">
+                            <span class="scene-badge">場景：系學會教室</span>
+                            <h3>關卡 03：人力管理</h3>
+                        </div>
+                        <div class="stage-specs">
+                            <div class="spec-row">
+                                <span class="spec-label">LEARNING // 學習內容</span>
+                                <p>人力資源配置、組織分工與團隊協作</p>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">MECHANIC // 實作任務</span>
+                                <p>迎新活動報名人數超載，玩家需先與各幹部 NPC 對話掌握其專長、興趣與經驗，再進入工作分配儀表板，將成員頭像拖曳配置至「活動組、總務組、美宣組、器攝組」達成最佳分工。</p>
+                            </div>
+                            <div class="spec-row highlight-spec">
+                                <span class="spec-label">CORE EXPERIENCE // 核心體驗</span>
+                                <p><strong>決策分析與協調</strong> — 學習依據成員特質適才適所，體會專案團隊協作與資源調度的關鍵。</p>
+                            </div>
+                        </div>
                     </div>
-                    <h3>管理</h3>
-                    <p>依據每位夥伴的專長屬性分配任務角色，學習在專案執行中協調資源與團隊溝通。</p>
-                </article>
-                <article class="topic-card">
-                    <div class="card-head">
-                        <span class="topic-num">04 / EDUCATION</span>
-                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+
+                    <!-- 關卡 4 -->
+                    <div class="stage-panel" id="stage-4">
+                        <div class="stage-header">
+                            <span class="scene-badge">場景：走廊（志工隊任務）</span>
+                            <h3>關卡 04：教育設計</h3>
+                        </div>
+                        <div class="stage-specs">
+                            <div class="spec-row">
+                                <span class="spec-label">LEARNING // 學習內容</span>
+                                <p>系統化教學設計流程（ADDIE 模型）</p>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-label">MECHANIC // 五階段實作任務</span>
+                                <p>與志工隊隊長對話進行<strong>需求分析（A）</strong> → 依「案例引起動機 → 模仿示範 → 協同創作」由淺入深拖曳重構<strong>課程架構（D）</strong> → 挑選對應<strong>教學簡報（D/I）</strong> → 檢視課後回饋單找出教學問題與<strong>改進對策（E）</strong>。</p>
+                            </div>
+                            <div class="spec-row highlight-spec">
+                                <span class="spec-label">CORE EXPERIENCE // 核心體驗</span>
+                                <p><strong>系統化教學思維</strong> — 完整體驗如何將零散素材轉化為循序漸進、具學習成效的數位課程。</p>
+                            </div>
+                        </div>
                     </div>
-                    <h3>教育</h3>
-                    <p>梳理教學脈絡與知識架構圖，思考如何將複雜概念轉化為清晰易懂的數位學習歷程。</p>
-                </article>
+                </div>
             </div>
         </section>
 
-        <!-- 角色介紹區塊 -->
+        <!-- 角色介紹與專題整合呈現 -->
         <section class="characters section" id="characters">
             <div class="section-heading">
-                <span class="section-eyebrow">CHARACTERS</span>
-                <h2>角色介紹</h2>
-                <p>在《V-Link 數位系》中登場的核心角色</p>
+                <span class="section-eyebrow">CHARACTERS & PROJECT</span>
+                <h2>角色介紹與專題成果</h2>
+                <p>以「虛擬角色 × 遊戲體驗 × 系所推廣」為核心打造的跨媒介畢專作品</p>
             </div>
 
             <div class="char-grid">
@@ -157,42 +229,67 @@
                     </div>
                     <div class="char-info">
                         <div class="char-header">
-                            <span class="char-role role-player">玩家扮演角色</span>
+                            <span class="char-role role-player">PLAYER // 玩家扮演角色</span>
                             <h3>滴寶</h3>
                         </div>
                         <p class="char-desc">
-                            玩家在遊戲中親自操縱的主角！帶著對數位領域的好奇心踏入各個主題空間，透過移動、跳躍與調查場景線索，親自操作各項數位工具完成關卡挑戰。
+                            數位系吉祥物，也是玩家在遊戲中親自操縱的新生主角！因宿舍裡的一張神祕紙條被傳送進教育館，透過移動、跳躍與互動開啟各關卡面板，親手完成四項試煉任務。
                         </p>
                         <ul class="char-traits">
-                            <li><strong>角色定位：</strong>玩家操作主角 / 關卡探索者</li>
+                            <li><strong>角色定位：</strong>玩家操作主角 / 數位系新生視角</li>
                             <li><strong>特質：</strong>行動力十足、勇於嘗試、好奇心旺盛</li>
                         </ul>
                     </div>
                 </article>
 
-                <!-- 角色二：皮克西雅（活潑導覽員） -->
+                <!-- 角色二：皮克西雅（熱愛寫程式與畫畫的系排一助手） -->
                 <article class="char-card">
                     <div class="char-portrait pixia-bg">
                         <img src="images/pixia.png" alt="皮克西雅">
                     </div>
                     <div class="char-info">
                         <div class="char-header">
-                            <span class="char-role role-guide">活潑導覽夥伴</span>
+                            <span class="char-role role-guide">PARTNER // 系排一助手</span>
                             <h3>皮克西雅</h3>
                         </div>
                         <p class="char-desc">
-                            個性活潑開朗、充滿朝氣的數位系引導員！在冒險過程中隨時為滴寶介紹各領域的專業知識、發布關卡任務，並在解謎遇到瓶頸時給予關鍵提示。
+                            喜歡寫程式與畫畫的數位系系排一學霸助手！個性活潑開朗、元氣十足，在各個場景中陪伴滴寶一起分析任務需求，用輕鬆好懂的方式解說專業工具與知識。
                         </p>
                         <ul class="char-traits">
-                            <li><strong>角色定位：</strong>系統引導員 / 任務解說夥伴</li>
-                            <li><strong>特質：</strong>活潑熱情、反應快、可靠的領航員</li>
+                            <li><strong>角色定位：</strong>專屬探索助手 / Live2D 虛擬角色</li>
+                            <li><strong>特質：</strong>活潑熱情、擅長程式與繪畫、可靠學霸</li>
                         </ul>
                     </div>
                 </article>
             </div>
+
+            <!-- 專題三大繳交成果整合條（呼應企畫書預期成果：遊戲、Live2D、文創周邊） -->
+            <div class="deliverables-strip">
+                <div class="deliv-item">
+                    <span class="deliv-num">01</span>
+                    <div>
+                        <strong>Unity 2D 互動解謎遊戲</strong>
+                        <p>包含序章、四大領域關卡與結業職涯彩蛋</p>
+                    </div>
+                </div>
+                <div class="deliv-item">
+                    <span class="deliv-num">02</span>
+                    <div>
+                        <strong>Live2D 虛擬角色模型</strong>
+                        <p>完整角色分層、表情切換與動態捕捉展示</p>
+                    </div>
+                </div>
+                <div class="deliv-item">
+                    <span class="deliv-num">03</span>
+                    <div>
+                        <strong>角色主題文創周邊</strong>
+                        <p>原創角色造型貼紙、壓克力立牌實體設計</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <!-- 遊戲區：整屏置中＋完整按鍵說明列 -->
+        <!-- 遊戲區 -->
         <section class="play-section" id="play">
             <div class="game-container">
                 <div class="game-frame">
@@ -204,7 +301,6 @@
                     </iframe>
                 </div>
 
-                <!-- 遊戲正下方的完整遊玩方式與控制列 -->
                 <div class="game-controls-bar">
                     <div class="controls-guide">
                         <span class="guide-label">桌機鍵盤操作</span>
@@ -227,11 +323,28 @@
     </footer>
 
     <script>
+        // 全螢幕切換
         document.getElementById('fullscreen-btn').addEventListener('click', function () {
             const iframe = document.querySelector('.game-frame iframe');
             if (iframe.requestFullscreen) {
                 iframe.requestFullscreen();
             }
+        });
+
+        // 互動式關卡分頁切換
+        const stageTabs = document.querySelectorAll('.stage-tab');
+        const stagePanels = document.querySelectorAll('.stage-panel');
+
+        stageTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetId = 'stage-' + tab.getAttribute('data-stage');
+
+                stageTabs.forEach(t => t.classList.remove('active'));
+                stagePanels.forEach(p => p.classList.remove('active'));
+
+                tab.classList.add('active');
+                document.getElementById(targetId).classList.add('active');
+            });
         });
     </script>
 </body>
