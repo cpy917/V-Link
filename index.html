@@ -3,127 +3,183 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>V-Link 數位系｜數位學習解謎冒險</title>
+    <title>V-Link 數位系｜畢業專題互動遊戲</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="site-header">
-        <a class="logo" href="#home">
-            V<span>-</span>Link <small>數位系</small>
-        </a>
+        <a class="logo" href="#home">V<span>-</span>Link <small>數位系</small></a>
         <nav aria-label="主要導覽">
-            <a href="#about">關於遊戲</a>
+            <a href="#about">遊戲介紹</a>
+            <a href="#characters">角色介紹</a>
             <a href="#play" class="nav-pill">開始遊玩</a>
         </nav>
     </header>
 
     <main>
+        <!-- 首頁主視覺（乾淨聚焦，不放操作按鍵） -->
         <section class="hero" id="home">
-            <div class="watercolor-blob blob-purple" aria-hidden="true"></div>
-            <div class="watercolor-blob blob-yellow" aria-hidden="true"></div>
-
             <div class="hero-content">
-                <span class="badge-tag">✿ 數位學習設計與管理學系 畢業專題</span>
-                <h1>V<span>-</span>Link 數位系<br><small>一場關於學習與探索的溫暖冒險</small></h1>
+                <span class="dept-tag">國立嘉義大學 數位學習設計與管理學系｜畢業專題</span>
+                <h1>V<span>-</span>Link 數位系</h1>
+                <p class="hero-subtitle">用互動解謎，打開數位學習的四個視角</p>
                 <p class="hero-description">
-                    跟著可愛的夥伴們一起走進數位系的世界！在充滿手繪溫度的關卡中，解開程式、設計、管理與教育的小謎題。
+                    《V-Link 數位系》結合虛擬角色引導與 2D 橫向卷軸解謎，帶領玩家走進由程式、設計、管理與教育交織而成的數位空間，在探索與實作中認識數位學習的多元樣貌。
                 </p>
                 <div class="hero-actions">
-                    <a class="game-pill-btn" href="#play">前往開始遊戲 ✿</a>
-                    <span class="key-hint">操作方式：<kbd>A</kbd><kbd>D</kbd> 移動 ／ <kbd>E</kbd><kbd>F</kbd> 互動</span>
+                    <a class="primary-btn" href="#play">立即開始遊玩 →</a>
+                    <a class="secondary-btn" href="#characters">認識登場角色</a>
                 </div>
             </div>
 
-            <!-- 手繪冒險日誌卡片（呼應遊戲內的四大領域與夥伴陪伴感） -->
-            <div class="storybook-card">
-                <div class="card-ribbon">冒險探索指南</div>
-                <ul class="quest-list">
-                    <li>
-                        <span class="quest-dot dot-pink"></span>
-                        <div>
-                            <strong>關卡 01｜程式邏輯</strong>
-                            <span>動動腦，解開互動機關的秘密</span>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="quest-dot dot-yellow"></span>
-                        <div>
-                            <strong>關卡 02｜視覺設計</strong>
-                            <span>發現畫面細節與美感的小巧思</span>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="quest-dot dot-purple"></span>
-                        <div>
-                            <strong>關卡 03｜專案管理</strong>
-                            <span>學習規劃步調與團隊合作</span>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="quest-dot dot-orange"></span>
-                        <div>
-                            <strong>關卡 04｜數位教育</strong>
-                            <span>體驗寓教於樂的學習設計</span>
-                        </div>
-                    </li>
-                </ul>
+            <!-- 右側四大主題概覽卡片 -->
+            <div class="feature-panel">
+                <div class="panel-title">四大核心探索領域</div>
+                <div class="mini-grid">
+                    <div class="mini-item">
+                        <span class="num">01</span>
+                        <strong>程式邏輯</strong>
+                        <p>互動觸發與運算思維</p>
+                    </div>
+                    <div class="mini-item">
+                        <span class="num">02</span>
+                        <strong>視覺設計</strong>
+                        <p>介面美感與使用者體驗</p>
+                    </div>
+                    <div class="mini-item">
+                        <span class="num">03</span>
+                        <strong>專案管理</strong>
+                        <p>系統規劃與團隊協作</p>
+                    </div>
+                    <div class="mini-item">
+                        <span class="num">04</span>
+                        <strong>數位教育</strong>
+                        <p>教學設計與學習應用</p>
+                    </div>
+                </div>
             </div>
         </section>
 
+        <!-- 遊戲介紹（更完整的玩法與特色說明） -->
         <section class="about section" id="about">
             <div class="section-heading">
-                <span class="section-sub">ABOUT THE WORLD</span>
+                <span class="section-eyebrow">ABOUT THE GAME</span>
                 <h2>關於《V-Link 數位系》</h2>
-                <p class="about-text">
-                    我們將「數位學習設計與管理學系」的四大核心領域融入 2D 橫向卷軸解謎遊戲中，
-                    希望讓每位玩家在輕鬆可愛的探索過程裡，認識數位學習的多元樣貌。
-                </p>
             </div>
 
-            <div class="topic-grid">
-                <article class="topic-card card-01">
-                    <span class="topic-badge">01 程式</span>
-                    <h3>互動與邏輯</h3>
-                    <p>認識程式運作的基礎思維，體驗觸發機關與解謎的樂趣。</p>
+            <div class="about-layout">
+                <div class="about-story">
+                    <h3>用「玩」的方式認識數位學習</h3>
+                    <p>
+                        許多人聽到「數位學習設計與管理學系」，往往不確定我們究竟在學什麼。我們將系上的核心課程轉化為具象的場景與機關謎題，讓玩家不再只是被動閱讀簡介，而是親自進入關卡探索。
+                    </p>
+                    <p>
+                        在遊戲過程中，你將穿梭於不同主題的房間與關卡，透過觀察環境線索、收集關鍵道具並與角色對話，逐步解鎖成就並了解四大領域如何彼此連結。
+                    </p>
+                </div>
+
+                <div class="topic-grid">
+                    <article class="topic-card">
+                        <span class="topic-num">01 / PROGRAMMING</span>
+                        <h3>程式</h3>
+                        <p>從條件判斷到事件觸發，透過實體化的機關謎題理解互動系統背後的邏輯架構。</p>
+                    </article>
+                    <article class="topic-card">
+                        <span class="topic-num">02 / DESIGN</span>
+                        <h3>設計</h3>
+                        <p>體驗視覺引導、色彩配置與介面動線如何影響操作直覺與整體使用感受。</p>
+                    </article>
+                    <article class="topic-card">
+                        <span class="topic-num">03 / MANAGEMENT</span>
+                        <h3>管理</h3>
+                        <p>面對有限資源與任務目標，學習拆解問題步驟、規劃優先順序並推進專案完成。</p>
+                    </article>
+                    <article class="topic-card">
+                        <span class="topic-num">04 / EDUCATION</span>
+                        <h3>教育</h3>
+                        <p>思考如何將抽象知識轉化為循序漸進的互動引導，打造真正有效的數位學習體驗。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 角色介紹區塊 -->
+        <section class="characters section" id="characters">
+            <div class="section-heading">
+                <span class="section-eyebrow">CHARACTERS</span>
+                <h2>角色介紹</h2>
+                <p>在《V-Link 數位系》中陪伴你探索與解謎的核心夥伴</p>
+            </div>
+
+            <div class="char-grid">
+                <!-- 角色一：皮克西雅 -->
+                <article class="char-card">
+                    <div class="char-portrait">
+                        <!-- 若有角色立繪圖片，可把下方 div 換成 <img src="pixia.png" alt="皮克西雅"> -->
+                        <div class="portrait-placeholder pixia-bg">
+                            <span>角色立繪預留區<br><small>（可替換為皮克西雅透明底圖檔）</small></span>
+                        </div>
+                    </div>
+                    <div class="char-info">
+                        <div class="char-header">
+                            <span class="char-role">活潑導覽員</span>
+                            <h3>皮克西雅</h3>
+                        </div>
+                        <p class="char-desc">
+                            充滿好奇心與行動力的數位系虛擬導覽員！個性開朗直率，總是用滿滿的活力帶領玩家穿梭在各個關卡之間，遇到卡關時也會適時給予提示與鼓勵。
+                        </p>
+                        <ul class="char-traits">
+                            <li><strong>定位：</strong>領航夥伴 / 關卡引導</li>
+                            <li><strong>個性：</strong>活潑熱情、好奇心強、行動派</li>
+                        </ul>
+                    </div>
                 </article>
-                <article class="topic-card card-02">
-                    <span class="topic-badge">02 設計</span>
-                    <h3>視覺與體驗</h3>
-                    <p>從角色繪製到介面排版，感受以使用者為中心的設計溫度。</p>
-                </article>
-                <article class="topic-card card-03">
-                    <span class="topic-badge">03 管理</span>
-                    <h3>規劃與協作</h3>
-                    <p>了解專案如何從發想一步步落實，體驗溝通與整合的重要性。</p>
-                </article>
-                <article class="topic-card card-04">
-                    <span class="topic-badge">04 教育</span>
-                    <h3>教學與應用</h3>
-                    <p>思考如何把知識轉化為有趣、好懂又讓人想主動探索的數位教材。</p>
+
+                <!-- 角色二：滴寶 -->
+                <article class="char-card">
+                    <div class="char-portrait">
+                        <!-- 若有角色立繪圖片，可把下方 div 換成 <img src="dibao.png" alt="滴寶"> -->
+                        <div class="portrait-placeholder dibao-bg">
+                            <span>角色立繪預留區<br><small>（可替換為滴寶透明底圖檔）</small></span>
+                        </div>
+                    </div>
+                    <div class="char-info">
+                        <div class="char-header">
+                            <span class="char-role">探索好搭檔</span>
+                            <h3>滴寶</h3>
+                        </div>
+                        <p class="char-desc">
+                            跟在身旁一起冒險的靈巧夥伴，對場景裡的細節與隱藏機關特別敏銳，陪伴玩家在探索房間、收集線索的過程中發現各種意想不到的驚喜。
+                        </p>
+                        <ul class="char-traits">
+                            <li><strong>定位：</strong>隨行夥伴 / 線索探索</li>
+                            <li><strong>個性：</strong>機靈敏銳、忠實可靠、喜歡探索</li>
+                        </ul>
+                    </div>
                 </article>
             </div>
         </section>
 
-        <section class="play-section section" id="play">
-            <div class="section-heading">
-                <span class="section-sub">LET'S PLAY</span>
-                <h2>開始冒險</h2>
-                <p>點擊下方遊戲畫面即可開始遊玩，推薦使用全螢幕模式體驗完整畫面！</p>
-            </div>
-
-            <div class="game-frame">
-                <div class="frame-topbar">
-                    <span>✿ V-Link 數位系</span>
-                    <span>建議使用電腦鍵盤操作</span>
+        <!-- 遊戲區：獨立滿版視窗區塊，確保上下完整不被裁切 -->
+        <section class="play-section" id="play">
+            <div class="game-container">
+                <div class="game-frame">
+                    <iframe
+                        src="game/index.html"
+                        title="V-Link Unity WebGL 遊戲"
+                        allow="fullscreen; autoplay"
+                        allowfullscreen>
+                    </iframe>
                 </div>
-                <iframe
-                    src="game/index.html"
-                    title="V-Link Unity WebGL 遊戲"
-                    allow="fullscreen; autoplay"
-                    allowfullscreen>
-                </iframe>
-                <div class="game-help">
-                    <span>小提醒：若按鍵沒有反應，請先用滑鼠點一下遊戲畫面喔！</span>
+
+                <!-- 遊玩方式與控制列放在遊戲正下方 -->
+                <div class="game-controls-bar">
+                    <div class="controls-guide">
+                        <span class="guide-label">遊玩方式</span>
+                        <span><kbd>A</kbd> <kbd>D</kbd> 或 <kbd>←</kbd> <kbd>→</kbd> 左右移動</span>
+                        <span><kbd>E</kbd> / <kbd>F</kbd> 互動與確認</span>
+                        <span class="click-note">（若按鍵無反應，請先用滑鼠點擊一次遊戲畫面）</span>
+                    </div>
                     <button type="button" id="fullscreen-btn">全螢幕遊玩 ⛶</button>
                 </div>
             </div>
@@ -132,7 +188,7 @@
 
     <footer>
         <a class="logo footer-logo" href="#home">V<span>-</span>Link <small>數位系</small></a>
-        <p>© V-Link 數位系｜數位學習設計與管理學系 畢業專題展示</p>
+        <p>© V-Link 數位系｜國立嘉義大學 數位學習設計與管理學系 畢業專題</p>
     </footer>
 
     <script>

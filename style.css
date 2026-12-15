@@ -1,15 +1,13 @@
-/* ===== 呼應《V-Link 數位系》手繪水彩繪本風色票 ===== */
+/* ===== 活潑暖調繪本風色彩變數（不甜膩、高對比） ===== */
 :root {
-    --cream-bg: #faf6ec;      /* 遊戲主畫面暖奶油底色 */
-    --paper-white: #fffdf7;   /* 卡片亮米白 */
-    --cocoa: #5a3219;         /* 遊戲標題與按鈕深可可棕 */
-    --cocoa-light: #85624a;   /* 內文柔棕色 */
-    --btn-fill: #e8dfc8;      /* 遊戲「開始遊戲」按鈕底色 */
-    --btn-hover: #f6d57e;     /* 暖黃互動高光 */
-    --accent-red: #d94e4e;    /* 角色紅花/狐狸點綴色 */
-    --pastel-purple: #e6dcf2; /* 背景左上水彩淡紫 */
-    --pastel-yellow: #fbe9b0; /* 背景右上水彩暖黃 */
-    --line-soft: #dfd2b8;     /* 柔和紙張邊框線 */
+    --cream-bg: #faf6ed;      /* 暖奶油紙張底色 */
+    --paper-white: #fffdf8;   /* 亮米白卡片底色 */
+    --cocoa: #4a2a16;         /* 深可可棕主文字與線條 */
+    --cocoa-light: #7a5841;   /* 次要內文棕 */
+    --coral: #e05344;         /* 活潑珊瑚紅重點色 */
+    --amber: #f2b84b;         /* 陽光暖黃互動色 */
+    --btn-fill: #efe5cf;      /* 遊戲按鈕底色 */
+    --line-soft: #dfd2b8;     /* 柔和邊框線 */
 }
 
 * {
@@ -25,7 +23,7 @@ body {
     font-family: "Microsoft JhengHei", "Noto Sans TC", "PingFang TC", sans-serif;
     color: var(--cocoa);
     background-color: var(--cream-bg);
-    line-height: 1.8;
+    line-height: 1.75;
 }
 
 a {
@@ -33,36 +31,32 @@ a {
     text-decoration: none;
 }
 
-/* ===== 導覽列 ===== */
+/* ===== 導覽列（取消 sticky 避免遮擋遊戲視窗） ===== */
 .site-header {
-    height: 76px;
+    height: 74px;
     padding: 0 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgba(255, 253, 247, 0.92);
+    background: var(--paper-white);
     border-bottom: 2px solid var(--line-soft);
-    position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
 .logo {
     display: inline-flex;
     align-items: baseline;
     gap: 8px;
-    font-size: 26px;
+    font-size: 25px;
     font-weight: 900;
-    letter-spacing: 1px;
     color: var(--cocoa);
 }
 
 .logo span {
-    color: var(--accent-red);
+    color: var(--coral);
 }
 
 .logo small {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 800;
     color: var(--cocoa-light);
 }
@@ -84,243 +78,178 @@ nav a:hover {
     color: var(--cocoa);
 }
 
-/* 還原遊戲主畫面的膠囊按鈕造型 */
 .nav-pill {
     padding: 6px 18px;
-    background: var(--btn-fill);
+    background: var(--amber);
     color: var(--cocoa);
     border: 2px solid var(--cocoa);
     border-radius: 999px;
     box-shadow: 0 2px 0 var(--cocoa);
-    transition: transform 0.15s ease, background 0.15s ease;
+    transition: transform 0.15s ease;
 }
 
 .nav-pill:hover {
-    background: var(--btn-hover);
     transform: translateY(-1px);
 }
 
-/* ===== 首頁主視覺（帶水彩暈染背景） ===== */
+/* ===== 首頁主視覺 ===== */
 .hero {
-    position: relative;
-    overflow: hidden;
-    padding: 75px 9%;
+    padding: 72px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 48px;
-    background: var(--cream-bg);
-    border-bottom: 2px dashed var(--line-soft);
-}
-
-/* 左上淡紫與右上暖黃水彩暈染 */
-.watercolor-blob {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(55px);
-    opacity: 0.75;
-    pointer-events: none;
-}
-
-.blob-purple {
-    width: 380px;
-    height: 340px;
-    top: -80px;
-    left: -60px;
-    background: var(--pastel-purple);
-}
-
-.blob-yellow {
-    width: 420px;
-    height: 360px;
-    top: -60px;
-    right: -40px;
-    background: var(--pastel-yellow);
+    background: linear-gradient(135deg, #faf6ed 0%, #f6efe0 100%);
+    border-bottom: 2px solid var(--line-soft);
 }
 
 .hero-content {
-    position: relative;
-    z-index: 1;
-    max-width: 560px;
+    max-width: 550px;
 }
 
-.badge-tag {
+.dept-tag {
     display: inline-block;
     padding: 4px 14px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     font-size: 13px;
-    font-weight: 700;
-    color: var(--cocoa);
+    font-weight: 800;
+    color: var(--coral);
     background: var(--paper-white);
     border: 1.5px solid var(--line-soft);
-    border-radius: 999px;
+    border-radius: 6px;
 }
 
 .hero h1 {
     margin: 0;
-    font-size: clamp(38px, 4.8vw, 56px);
+    font-size: clamp(40px, 5vw, 60px);
     font-weight: 900;
-    line-height: 1.25;
+    line-height: 1.15;
     color: var(--cocoa);
 }
 
 .hero h1 span {
-    color: var(--accent-red);
+    color: var(--coral);
 }
 
-.hero h1 small {
-    display: block;
-    margin-top: 8px;
-    font-size: clamp(20px, 2.5vw, 28px);
+.hero-subtitle {
+    margin: 12px 0 18px;
+    font-size: 20px;
     font-weight: 800;
-    color: var(--cocoa-light);
+    color: var(--cocoa);
 }
 
 .hero-description {
-    margin: 22px 0 30px;
+    margin: 0 0 30px;
     color: var(--cocoa-light);
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 18px;
+    gap: 14px;
 }
 
-/* 100% 復刻遊戲裡「開始遊戲」的膠囊雙線按鈕 */
-.game-pill-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 28px;
-    font-size: 17px;
+.primary-btn {
+    padding: 12px 26px;
+    font-size: 16px;
     font-weight: 900;
-    letter-spacing: 1px;
     color: var(--cocoa);
-    background: var(--btn-fill);
+    background: var(--amber);
     border: 2.5px solid var(--cocoa);
-    border-radius: 999px;
-    box-shadow: inset 0 0 0 3px var(--paper-white), 0 4px 0 var(--cocoa);
-    transition: transform 0.15s ease, background 0.15s ease;
+    border-radius: 10px;
+    box-shadow: 0 4px 0 var(--cocoa);
+    transition: transform 0.15s ease;
 }
 
-.game-pill-btn:hover {
-    background: var(--btn-hover);
+.primary-btn:hover {
     transform: translateY(-2px);
 }
 
-.game-pill-btn:active {
-    transform: translateY(1px);
-    box-shadow: inset 0 0 0 3px var(--paper-white), 0 1px 0 var(--cocoa);
-}
-
-.key-hint {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--cocoa-light);
-}
-
-kbd {
-    display: inline-block;
-    padding: 1px 7px;
-    margin: 0 2px;
-    font-family: inherit;
-    font-size: 12px;
+.secondary-btn {
+    padding: 12px 22px;
+    font-size: 15px;
     font-weight: 800;
     color: var(--cocoa);
     background: var(--paper-white);
-    border: 1.5px solid var(--cocoa);
-    border-radius: 6px;
-    box-shadow: 0 2px 0 var(--cocoa);
+    border: 2px solid var(--cocoa);
+    border-radius: 10px;
+    transition: background 0.15s ease;
 }
 
-/* ===== 右側手繪冒險手帳卡片 ===== */
-.storybook-card {
-    position: relative;
-    z-index: 1;
+.secondary-btn:hover {
+    background: var(--btn-fill);
+}
+
+/* 右側四大領域卡片 */
+.feature-panel {
     width: 100%;
-    max-width: 410px;
-    padding: 28px 26px 22px;
+    max-width: 440px;
+    padding: 24px;
     background: var(--paper-white);
     border: 2.5px solid var(--cocoa);
-    border-radius: 22px;
+    border-radius: 16px;
     box-shadow: 6px 6px 0 var(--line-soft);
 }
 
-.card-ribbon {
-    position: absolute;
-    top: -15px;
-    left: 24px;
-    padding: 2px 16px;
-    background: var(--btn-hover);
-    color: var(--cocoa);
-    font-size: 13px;
+.panel-title {
+    font-size: 15px;
     font-weight: 900;
-    border: 2px solid var(--cocoa);
-    border-radius: 999px;
+    color: var(--cocoa);
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed var(--line-soft);
 }
 
-.quest-list {
-    list-style: none;
-    margin: 6px 0 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
+.mini-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 12px;
 }
 
-.quest-list li {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 10px 14px;
+.mini-item {
+    padding: 14px;
     background: var(--cream-bg);
     border: 1.5px solid var(--line-soft);
-    border-radius: 14px;
+    border-radius: 10px;
 }
 
-.quest-dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    border: 2px solid var(--cocoa);
-    flex-shrink: 0;
+.mini-item .num {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--coral);
+    margin-bottom: 2px;
 }
 
-.dot-pink { background: #f2a6b6; }
-.dot-yellow { background: #f7cf68; }
-.dot-purple { background: #c8b6e2; }
-.dot-orange { background: #f29c6b; }
-
-.quest-list strong {
+.mini-item strong {
     display: block;
-    font-size: 14px;
+    font-size: 16px;
     color: var(--cocoa);
 }
 
-.quest-list span {
+.mini-item p {
+    margin: 4px 0 0;
     font-size: 12px;
     color: var(--cocoa-light);
 }
 
-/* ===== 關於遊戲區塊 ===== */
+/* ===== 共用區塊標題 ===== */
 .section {
     padding: 75px 8%;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 42px;
 }
 
-.section-sub {
-    display: inline-block;
+.section-eyebrow {
+    display: block;
     font-size: 12px;
-    font-weight: 800;
+    font-weight: 900;
     letter-spacing: 2px;
-    color: var(--accent-red);
+    color: var(--coral);
     margin-bottom: 4px;
 }
 
@@ -328,91 +257,206 @@ kbd {
     margin: 0;
     font-size: 32px;
     font-weight: 900;
-    color: var(--cocoa);
 }
 
-.about-text {
-    max-width: 720px;
-    margin: 14px auto 0;
+.section-heading p {
+    margin: 8px 0 0;
     color: var(--cocoa-light);
     font-size: 15px;
+}
+
+/* ===== 遊戲介紹區塊 ===== */
+.about {
+    background: var(--paper-white);
+    border-bottom: 2px solid var(--line-soft);
+}
+
+.about-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.about-story {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 28px 32px;
+    background: var(--cream-bg);
+    border: 2px solid var(--line-soft);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.about-story h3 {
+    margin: 0 0 12px;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.about-story p {
+    margin: 0 0 10px;
+    color: var(--cocoa-light);
+    font-size: 15px;
+}
+
+.about-story p:last-child {
+    margin-bottom: 0;
 }
 
 .topic-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    gap: 18px;
 }
 
 .topic-card {
-    padding: 24px 22px;
-    background: var(--paper-white);
+    padding: 24px 20px;
+    background: var(--cream-bg);
     border: 2px solid var(--cocoa);
-    border-radius: 20px;
+    border-radius: 14px;
     box-shadow: 0 4px 0 var(--line-soft);
-    transition: transform 0.15s ease;
 }
 
-.topic-card:hover {
-    transform: translateY(-3px);
-}
-
-.topic-badge {
-    display: inline-block;
-    padding: 3px 12px;
+.topic-num {
     font-size: 12px;
-    font-weight: 800;
-    border-radius: 999px;
-    border: 1.5px solid var(--cocoa);
-    color: var(--cocoa);
+    font-weight: 900;
+    color: var(--coral);
+    letter-spacing: 1px;
 }
-
-.card-01 .topic-badge { background: #fce2e6; }
-.card-02 .topic-badge { background: #fff0c2; }
-.card-03 .topic-badge { background: #ebe1f7; }
-.card-04 .topic-badge { background: #fde3cf; }
 
 .topic-card h3 {
-    margin: 14px 0 8px;
+    margin: 8px 0 8px;
     font-size: 20px;
     font-weight: 900;
-    color: var(--cocoa);
 }
 
 .topic-card p {
     margin: 0;
-    color: var(--cocoa-light);
     font-size: 14px;
+    color: var(--cocoa-light);
 }
 
-/* ===== 遊戲遊玩區 ===== */
+/* ===== 角色介紹區塊 ===== */
+.characters {
+    background: var(--cream-bg);
+    border-bottom: 2px solid var(--line-soft);
+}
+
+.char-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.char-card {
+    display: flex;
+    gap: 22px;
+    padding: 24px;
+    background: var(--paper-white);
+    border: 2.5px solid var(--cocoa);
+    border-radius: 16px;
+    box-shadow: 5px 5px 0 var(--line-soft);
+}
+
+.char-portrait {
+    width: 160px;
+    flex-shrink: 0;
+}
+
+.char-portrait img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: var(--cream-bg);
+    border: 1.5px solid var(--line-soft);
+}
+
+.portrait-placeholder {
+    width: 100%;
+    height: 210px;
+    border-radius: 10px;
+    border: 2px dashed var(--cocoa-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--cocoa-light);
+}
+
+.pixia-bg { background: #fdf0ed; }
+.dibao-bg { background: #fdf6e7; }
+
+.char-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.char-role {
+    display: inline-block;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 800;
+    background: var(--amber);
+    border: 1.5px solid var(--cocoa);
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.char-header h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.char-desc {
+    margin: 10px 0 14px;
+    font-size: 14px;
+    color: var(--cocoa-light);
+}
+
+.char-traits {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0 0;
+    border-top: 1.5px dashed var(--line-soft);
+    font-size: 13px;
+    color: var(--cocoa);
+}
+
+.char-traits li + li {
+    margin-top: 4px;
+}
+
+/* ===== 遊戲遊玩區：整屏置中，徹底解決卡一半問題 ===== */
 .play-section {
-    background: #f3ecdc;
-    border-top: 2px dashed var(--line-soft);
-    padding: 55px 5% 75px;
+    min-height: 100vh;
+    padding: 24px 4%;
+    background: #efe6d5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-container {
+    width: 100%;
+    /* 預留下方控制列約 76px，確保 16:9 遊戲框 + 控制列能 100% 完整塞進螢幕視窗 */
+    max-width: min(1120px, calc((100vh - 96px) * 16 / 9));
+    margin: 0 auto;
 }
 
 .game-frame {
     width: 100%;
-    max-width: min(1120px, calc((100vh - 175px) * 16 / 9));
-    margin: 0 auto;
-    background: var(--paper-white);
     border: 3px solid var(--cocoa);
-    border-radius: 22px;
+    border-radius: 14px 14px 0 0;
     overflow: hidden;
-    box-shadow: 0 8px 0 var(--line-soft);
-}
-
-.frame-topbar {
-    padding: 10px 18px;
-    background: var(--btn-fill);
-    border-bottom: 2px solid var(--cocoa);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 13px;
-    font-weight: 800;
-    color: var(--cocoa);
+    background: var(--cream-bg);
 }
 
 .game-frame iframe {
@@ -420,45 +464,80 @@ kbd {
     width: 100%;
     aspect-ratio: 16 / 9;
     border: 0;
-    background: var(--cream-bg);
 }
 
-.game-help {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+/* 遊戲正下方的遊玩方式與控制列 */
+.game-controls-bar {
     padding: 12px 18px;
     background: var(--paper-white);
-    border-top: 2px solid var(--line-soft);
-    color: var(--cocoa-light);
+    border: 3px solid var(--cocoa);
+    border-top: 0;
+    border-radius: 0 0 14px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.controls-guide {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
     font-size: 13px;
     font-weight: 700;
+    color: var(--cocoa);
+}
+
+.guide-label {
+    padding: 2px 10px;
+    background: var(--coral);
+    color: #fff;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+kbd {
+    display: inline-block;
+    padding: 1px 6px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    background: var(--cream-bg);
+    border: 1.5px solid var(--cocoa);
+    border-radius: 5px;
+    box-shadow: 0 2px 0 var(--cocoa);
+}
+
+.click-note {
+    color: var(--cocoa-light);
+    font-weight: 600;
 }
 
 #fullscreen-btn {
-    padding: 6px 16px;
-    background: var(--btn-fill);
+    padding: 7px 16px;
+    background: var(--amber);
     color: var(--cocoa);
     border: 2px solid var(--cocoa);
-    border-radius: 999px;
+    border-radius: 8px;
     box-shadow: 0 2px 0 var(--cocoa);
     font-family: inherit;
     font-size: 13px;
-    font-weight: 800;
+    font-weight: 900;
     cursor: pointer;
-    transition: background 0.15s ease, transform 0.15s ease;
+    transition: transform 0.15s ease;
 }
 
 #fullscreen-btn:hover {
-    background: var(--btn-hover);
     transform: translateY(-1px);
 }
 
 /* ===== 頁尾 ===== */
 footer {
-    min-height: 88px;
-    padding: 22px 8%;
+    min-height: 84px;
+    padding: 20px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -478,16 +557,28 @@ footer p {
     font-weight: 700;
 }
 
-/* ===== 窄螢幕適應 ===== */
+/* ===== 響應式適應 ===== */
 @media (max-width: 960px) {
     .hero {
         flex-direction: column;
         align-items: flex-start;
     }
-    .storybook-card {
+    .feature-panel {
         max-width: 100%;
     }
     .topic-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+    .char-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .char-card {
+        flex-direction: column;
+    }
+    .char-portrait {
+        width: 100%;
     }
 }
