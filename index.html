@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- 輕量化懸浮膠囊導覽列（不遮擋遊戲畫面） -->
+    <!-- 懸浮膠囊導覽列 -->
     <header class="floating-nav">
         <a class="logo" href="#home">V<span>-</span>Link <small>數位系</small></a>
         <nav aria-label="主要導覽">
@@ -31,9 +31,10 @@
                     <a class="primary-btn" href="#play">立即啟動遊戲 →</a>
                     <a class="secondary-btn" href="#about">了解遊戲內容</a>
                 </div>
+                <p class="platform-badge">💻 本作品為電腦桌機版網頁遊戲，請使用鍵盤操作遊玩</p>
             </div>
 
-            <!-- 右側：仿遊戲視窗風格的四大領域 Icon 面板 -->
+            <!-- 右側：莫蘭迪黃紅視窗風格的四大領域 Icon 面板 -->
             <div class="window-panel">
                 <div class="window-topbar">
                     <div class="window-dots">
@@ -44,7 +45,6 @@
                 <div class="window-body">
                     <div class="module-card">
                         <div class="mod-icon icon-code">
-                            <!-- 程式 Icon -->
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
                         </div>
                         <div class="mod-text">
@@ -56,7 +56,6 @@
 
                     <div class="module-card">
                         <div class="mod-icon icon-design">
-                            <!-- 設計/攝影 Icon -->
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><circle cx="11" cy="11" r="2"></circle></svg>
                         </div>
                         <div class="mod-text">
@@ -68,7 +67,6 @@
 
                     <div class="module-card">
                         <div class="mod-icon icon-manage">
-                            <!-- 管理/團隊協作 Icon -->
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
                         </div>
                         <div class="mod-text">
@@ -80,7 +78,6 @@
 
                     <div class="module-card">
                         <div class="mod-icon icon-edu">
-                            <!-- 教育/教學設計 Icon -->
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
                         </div>
                         <div class="mod-text">
@@ -93,7 +90,7 @@
             </div>
         </section>
 
-        <!-- 遊戲介紹（重新排版：左重點＋右結構化說明） -->
+        <!-- 遊戲介紹（左右分欄排版） -->
         <section class="about section" id="about">
             <div class="about-header-grid">
                 <div class="about-lead">
@@ -128,7 +125,7 @@
                 <article class="topic-card">
                     <div class="card-head">
                         <span class="topic-num">02 / DESIGN</span>
-                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l-.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
                     </div>
                     <h3>設計</h3>
                     <p>在攝影棚與後製面板中調整曝光、對比與色調，體驗視覺傳達與使用者體驗的設計思維。</p>
@@ -152,7 +149,7 @@
             </div>
         </section>
 
-        <!-- 角色介紹區塊（修正滴寶為玩家扮演角色） -->
+        <!-- 角色介紹區塊 -->
         <section class="characters section" id="characters">
             <div class="section-heading">
                 <span class="section-eyebrow">CHARACTERS</span>
@@ -164,8 +161,9 @@
                 <!-- 角色一：滴寶（玩家扮演） -->
                 <article class="char-card">
                     <div class="char-portrait">
-                        <!-- 有立繪時，把下方 div 換成 <img src="dibao.png" alt="滴寶"> -->
-                        <img src="dibao.png" alt="滴寶">
+                        <div class="portrait-placeholder dibao-bg">
+                            <span>滴寶 立繪預留區<br><small>（可替換為透明底 PNG）</small></span>
+                        </div>
                     </div>
                     <div class="char-info">
                         <div class="char-header">
@@ -185,8 +183,9 @@
                 <!-- 角色二：皮克西雅（活潑導覽員） -->
                 <article class="char-card">
                     <div class="char-portrait">
-                        <!-- 有立繪時，把下方 div 換成 <img src="pixia.png" alt="皮克西雅"> -->
-                         <img src="pixia.png" alt="皮克西雅">
+                        <div class="portrait-placeholder pixia-bg">
+                            <span>皮克西雅 立繪預留區<br><small>（可替換為透明底 PNG）</small></span>
+                        </div>
                     </div>
                     <div class="char-info">
                         <div class="char-header">
@@ -220,15 +219,16 @@
                 <!-- 遊戲正下方的完整遊玩方式與控制列 -->
                 <div class="game-controls-bar">
                     <div class="controls-guide">
-                        <span class="guide-label">操作按鍵</span>
+                        <span class="guide-label">桌機鍵盤操作</span>
                         <span class="key-group"><kbd>A</kbd><kbd>D</kbd> 或 <kbd>←</kbd><kbd>→</kbd> 移動</span>
                         <span class="key-group"><kbd>Space</kbd> 跳躍</span>
-                        <span class="key-group"><kbd>E</kbd> / <kbd>F</kbd> 互動與確認</span>
+                        <span class="key-group"><kbd>E</kbd> 對話</span>
+                        <span class="key-group"><kbd>F</kbd> 任務</span>
                         <span class="key-group"><kbd>Q</kbd> 關閉面板</span>
                     </div>
                     <button type="button" id="fullscreen-btn">全螢幕遊玩 ⛶</button>
                 </div>
-                <p class="focus-hint">提示：進入頁面後請先用滑鼠點擊一次遊戲畫面，即可啟用鍵盤操作。</p>
+                <p class="focus-hint">💻 建議使用電腦（Windows / Mac）瀏覽器遊玩；進入後請先用滑鼠點擊一次遊戲畫面以啟用鍵盤操作。</p>
             </div>
         </section>
     </main>
