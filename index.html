@@ -7,12 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- 懸浮膠囊導覽列 -->
+    <!-- 懸浮膠囊導覽列（依照新順序：關於 → 角色 → 遊戲 → 關卡設計） -->
     <header class="floating-nav">
         <a class="logo" href="#home">V<span>-</span>Link <small>數位系</small></a>
         <nav aria-label="主要導覽">
-            <a href="#about">故事與關卡</a>
-            <a href="#characters">角色與專題</a>
+            <a href="#about">關於專題</a>
+            <a href="#characters">角色介紹</a>
+            <a href="#stages">關卡設計</a>
             <a href="#play" class="nav-cta">開始遊玩</a>
         </nav>
     </header>
@@ -29,12 +30,12 @@
                 </p>
                 <div class="hero-actions">
                     <a class="primary-btn" href="#play">立即啟動遊戲 →</a>
-                    <a class="secondary-btn" href="#about">瀏覽四關設計</a>
+                    <a class="secondary-btn" href="#about">認識專題緣起</a>
                 </div>
                 <p class="platform-badge">※ 本作品為電腦桌機版網頁遊戲，需使用實體鍵盤操作</p>
             </div>
 
-            <!-- 右側：遊戲核心特色視窗面板 -->
+            <!-- 右側：作品核心設計視窗面板 -->
             <div class="window-panel">
                 <div class="window-topbar">
                     <div class="window-dots">
@@ -76,31 +77,150 @@
             </div>
         </section>
 
-        <!-- 故事背景與互動式關卡瀏覽器 -->
+        <!-- 第一章：關於《V-Link 數位系》（包含專案動機、故事序章與三大專題成果） -->
         <section class="about section" id="about">
             <div class="section-heading">
-                <span class="section-eyebrow">STORY & STAGES</span>
-                <h2>故事開端與關卡設計</h2>
+                <span class="section-eyebrow">ABOUT THE PROJECT</span>
+                <h2>關於《V-Link 數位系》</h2>
+                <p>以「虛擬角色 × 遊戲體驗 × 系所推廣」為核心打造的畢業專題</p>
             </div>
 
-            <!-- 序章故事與設計初衷 -->
-            <div class="intro-banner">
-                <div class="intro-col">
+            <!-- 動機與故事開端 -->
+            <div class="motivation-grid">
+                <div class="motive-box">
+                    <span class="en-zh-tag">MOTIVATION // 專案動機</span>
+                    <h3>讓系所介紹從單向閱讀變成沉浸體驗</h3>
+                    <p>
+                        傳統系所宣傳多以靜態文字為主，互動性不足，外界往往好奇「數位學習設計與管理學系」究竟在學什麼。前期調查顯示，超過 83% 的受訪學生認同導入虛擬角色對系所推廣具有正面幫助，因此我們決定結合角色魅力與遊戲化任務，降低理解門檻並展現系上所學成果。
+                    </p>
+                </div>
+
+                <div class="motive-box">
                     <span class="en-zh-tag">PROLOGUE // 故事序章</span>
+                    <h3>開學前的神祕紙條與四項試煉</h3>
                     <p>
-                        「很多人常問：你們系什麼都學，到底在做什麼？」宿舍裡的一張神祕紙條發出光芒，將新生<strong>滴寶</strong>傳送至教育館，必須在開學前完成四項實務試煉，提前適應數位系的生存環境。
-                    </p>
-                </div>
-                <div class="intro-divider"></div>
-                <div class="intro-col">
-                    <span class="en-zh-tag">GAMEPLAY // 關卡機制</span>
-                    <p>
-                        全作包含 <strong>4 個獨立場景關卡</strong>，將「設計、程式、管理、教育」四大核心能力轉化為可即時互動的操作面板。點擊下方分頁查看各關任務內容：
+                        「在正式開學前，請完成這四項實務探索任務，提前適應未來的生存環境吧！」宿舍裡的一張神祕紙條發出光芒，將新生<strong>滴寶</strong>傳送進教育館，並在助手<strong>皮克西雅</strong>的引導下，逐一解開視覺設計、程式設計、人力管理與教育設計的挑戰。
                     </p>
                 </div>
             </div>
 
-            <!-- 互動式關卡切換面板（完全依據企畫書第五節實作內容） -->
+            <!-- 專題三大繳交成果整合條 -->
+            <div class="deliverables-wrapper">
+                <div class="deliverables-header">
+                    <span class="en-zh-tag">DELIVERABLES // 專題三大成果</span>
+                </div>
+                <div class="deliverables-strip">
+                    <div class="deliv-item">
+                        <span class="deliv-num">01</span>
+                        <div>
+                            <strong>Unity 2D 互動解謎遊戲</strong>
+                            <p>包含序章劇情、四大領域實作關卡與結業職涯彩蛋</p>
+                        </div>
+                    </div>
+                    <div class="deliv-item">
+                        <span class="deliv-num">02</span>
+                        <div>
+                            <strong>Live2D 虛擬角色模型</strong>
+                            <p>完整角色圖層拆解、表情切換與動態捕捉展示</p>
+                        </div>
+                    </div>
+                    <div class="deliv-item">
+                        <span class="deliv-num">03</span>
+                        <div>
+                            <strong>角色主題文創周邊</strong>
+                            <p>原創角色造型貼紙、壓克力立牌實體文創設計</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第二章：角色介紹（獨立純粹呈現兩位核心角色） -->
+        <section class="characters section" id="characters">
+            <div class="section-heading">
+                <span class="section-eyebrow">CHARACTERS</span>
+                <h2>角色介紹</h2>
+                <p>在《V-Link 數位系》中登場的核心角色</p>
+            </div>
+
+            <div class="char-grid">
+                <!-- 角色一：滴寶（玩家扮演） -->
+                <article class="char-card">
+                    <div class="char-portrait dibao-bg">
+                        <img src="images/dibao.png" alt="滴寶">
+                    </div>
+                    <div class="char-info">
+                        <div class="char-header">
+                            <span class="char-role role-player">PLAYER // 玩家扮演角色</span>
+                            <h3>滴寶</h3>
+                        </div>
+                        <p class="char-desc">
+                            數位系吉祥物，也是玩家在遊戲中親自操縱的新生主角！因宿舍裡的一張神祕紙條被傳送進教育館，透過移動、跳躍與互動開啟各關卡面板，親手完成四項試煉任務。
+                        </p>
+                        <ul class="char-traits">
+                            <li><strong>角色定位：</strong>玩家操作主角 / 數位系新生視角</li>
+                            <li><strong>特質：</strong>行動力十足、勇於嘗試、好奇心旺盛</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 角色二：皮克西雅（熱愛寫程式與畫畫的系排一助手） -->
+                <article class="char-card">
+                    <div class="char-portrait pixia-bg">
+                        <img src="images/pixia.png" alt="皮克西雅">
+                    </div>
+                    <div class="char-info">
+                        <div class="char-header">
+                            <span class="char-role role-guide">PARTNER // 系排一助手</span>
+                            <h3>皮克西雅</h3>
+                        </div>
+                        <p class="char-desc">
+                            喜歡寫程式與畫畫的數位系系排一學霸助手！個性活潑開朗、元氣十足，在各個場景中陪伴滴寶一起分析任務需求，用輕鬆好懂的方式解說專業工具與知識。
+                        </p>
+                        <ul class="char-traits">
+                            <li><strong>角色定位：</strong>專屬探索助手 / Live2D 虛擬角色</li>
+                            <li><strong>特質：</strong>活潑熱情、擅長程式與繪畫、可靠學霸</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 第三章：遊戲遊玩區 -->
+        <section class="play-section" id="play">
+            <div class="game-container">
+                <div class="game-frame">
+                    <iframe
+                        src="game/index.html"
+                        title="V-Link Unity WebGL 遊戲"
+                        allow="fullscreen; autoplay"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="game-controls-bar">
+                    <div class="controls-guide">
+                        <span class="guide-label">桌機鍵盤操作</span>
+                        <span class="key-group"><kbd>A</kbd><kbd>D</kbd> 或 <kbd>←</kbd><kbd>→</kbd> 移動</span>
+                        <span class="key-group"><kbd>Space</kbd> 跳躍</span>
+                        <span class="key-group"><kbd>E</kbd> 對話</span>
+                        <span class="key-group"><kbd>F</kbd> 任務</span>
+                        <span class="key-group"><kbd>Q</kbd> 關閉面板</span>
+                    </div>
+                    <button type="button" id="fullscreen-btn">全螢幕遊玩 ⛶</button>
+                </div>
+                <p class="focus-hint">※ 建議使用電腦（Windows / Mac）瀏覽器遊玩；進入後請先用滑鼠點擊一次遊戲畫面以啟用鍵盤操作。</p>
+            </div>
+        </section>
+
+        <!-- 第四章：關卡設計（互動式關卡切換瀏覽器） -->
+        <section class="stages section" id="stages">
+            <div class="section-heading">
+                <span class="section-eyebrow">STAGE DESIGN</span>
+                <h2>四大領域關卡設計</h2>
+                <p>每個系館場景對應一個獨立主題任務，點擊左側分頁查看各關學習內容與操作機制</p>
+            </div>
+
             <div class="stage-explorer">
                 <div class="stage-tabs" role="tablist" aria-label="關卡選擇">
                     <button type="button" class="stage-tab active" data-stage="1">
@@ -210,109 +330,6 @@
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- 角色介紹與專題整合呈現 -->
-        <section class="characters section" id="characters">
-            <div class="section-heading">
-                <span class="section-eyebrow">CHARACTERS & PROJECT</span>
-                <h2>角色介紹與專題成果</h2>
-                <p>以「虛擬角色 × 遊戲體驗 × 系所推廣」為核心打造的跨媒介畢專作品</p>
-            </div>
-
-            <div class="char-grid">
-                <!-- 角色一：滴寶（玩家扮演） -->
-                <article class="char-card">
-                    <div class="char-portrait dibao-bg">
-                        <img src="images/dibao.png" alt="滴寶">
-                    </div>
-                    <div class="char-info">
-                        <div class="char-header">
-                            <span class="char-role role-player">PLAYER // 玩家扮演角色</span>
-                            <h3>滴寶</h3>
-                        </div>
-                        <p class="char-desc">
-                            數位系吉祥物，也是玩家在遊戲中親自操縱的新生主角！因宿舍裡的一張神祕紙條被傳送進教育館，透過移動、跳躍與互動開啟各關卡面板，親手完成四項試煉任務。
-                        </p>
-                        <ul class="char-traits">
-                            <li><strong>角色定位：</strong>玩家操作主角 / 數位系新生視角</li>
-                            <li><strong>特質：</strong>行動力十足、勇於嘗試、好奇心旺盛</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <!-- 角色二：皮克西雅（熱愛寫程式與畫畫的系排一助手） -->
-                <article class="char-card">
-                    <div class="char-portrait pixia-bg">
-                        <img src="images/pixia.png" alt="皮克西雅">
-                    </div>
-                    <div class="char-info">
-                        <div class="char-header">
-                            <span class="char-role role-guide">PARTNER // 系排一助手</span>
-                            <h3>皮克西雅</h3>
-                        </div>
-                        <p class="char-desc">
-                            喜歡寫程式與畫畫的數位系系排一學霸助手！個性活潑開朗、元氣十足，在各個場景中陪伴滴寶一起分析任務需求，用輕鬆好懂的方式解說專業工具與知識。
-                        </p>
-                        <ul class="char-traits">
-                            <li><strong>角色定位：</strong>專屬探索助手 / Live2D 虛擬角色</li>
-                            <li><strong>特質：</strong>活潑熱情、擅長程式與繪畫、可靠學霸</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
-
-            <!-- 專題三大繳交成果整合條（呼應企畫書預期成果：遊戲、Live2D、文創周邊） -->
-            <div class="deliverables-strip">
-                <div class="deliv-item">
-                    <span class="deliv-num">01</span>
-                    <div>
-                        <strong>Unity 2D 互動解謎遊戲</strong>
-                        <p>包含序章、四大領域關卡與結業職涯彩蛋</p>
-                    </div>
-                </div>
-                <div class="deliv-item">
-                    <span class="deliv-num">02</span>
-                    <div>
-                        <strong>Live2D 虛擬角色模型</strong>
-                        <p>完整角色分層、表情切換與動態捕捉展示</p>
-                    </div>
-                </div>
-                <div class="deliv-item">
-                    <span class="deliv-num">03</span>
-                    <div>
-                        <strong>角色主題文創周邊</strong>
-                        <p>原創角色造型貼紙、壓克力立牌實體設計</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 遊戲區 -->
-        <section class="play-section" id="play">
-            <div class="game-container">
-                <div class="game-frame">
-                    <iframe
-                        src="game/index.html"
-                        title="V-Link Unity WebGL 遊戲"
-                        allow="fullscreen; autoplay"
-                        allowfullscreen>
-                    </iframe>
-                </div>
-
-                <div class="game-controls-bar">
-                    <div class="controls-guide">
-                        <span class="guide-label">桌機鍵盤操作</span>
-                        <span class="key-group"><kbd>A</kbd><kbd>D</kbd> 或 <kbd>←</kbd><kbd>→</kbd> 移動</span>
-                        <span class="key-group"><kbd>Space</kbd> 跳躍</span>
-                        <span class="key-group"><kbd>E</kbd> 對話</span>
-                        <span class="key-group"><kbd>F</kbd> 任務</span>
-                        <span class="key-group"><kbd>Q</kbd> 關閉面板</span>
-                    </div>
-                    <button type="button" id="fullscreen-btn">全螢幕遊玩 ⛶</button>
-                </div>
-                <p class="focus-hint">※ 建議使用電腦（Windows / Mac）瀏覽器遊玩；進入後請先用滑鼠點擊一次遊戲畫面以啟用鍵盤操作。</p>
             </div>
         </section>
     </main>

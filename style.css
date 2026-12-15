@@ -304,7 +304,7 @@ nav a:hover {
 
 .section-heading {
     text-align: center;
-    margin-bottom: 36px;
+    margin-bottom: 38px;
 }
 
 .section-eyebrow {
@@ -328,29 +328,10 @@ nav a:hover {
     font-size: 15px;
 }
 
-/* ===== 故事背景與互動式關卡瀏覽器 ===== */
-.about {
-    background: var(--bg-card);
-    border-bottom: 2px solid var(--line-border);
-}
-
-.intro-banner {
-    max-width: 1040px;
-    margin: 0 auto 32px;
-    padding: 22px 28px;
-    background: var(--bg-warm);
-    border: 2px solid var(--cocoa-ink);
-    border-radius: 14px;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    gap: 24px;
-    align-items: center;
-}
-
 .en-zh-tag {
     display: inline-block;
     padding: 2px 10px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     font-size: 11px;
     font-weight: 900;
     letter-spacing: 1px;
@@ -360,17 +341,306 @@ nav a:hover {
     border-radius: 5px;
 }
 
-.intro-col p {
+/* ===== 第一章：關於《V-Link 數位系》（動機＋序章＋專題三大成果） ===== */
+.about {
+    background: var(--bg-card);
+    border-bottom: 2px solid var(--line-border);
+}
+
+.motivation-grid {
+    max-width: 1040px;
+    margin: 0 auto 28px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.motive-box {
+    padding: 26px 28px;
+    background: var(--bg-warm);
+    border: 2px solid var(--cocoa-ink);
+    border-radius: 16px;
+}
+
+.motive-box h3 {
+    margin: 0 0 10px;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.motive-box p {
     margin: 0;
     font-size: 14.5px;
     color: var(--text-muted);
 }
 
-.intro-divider {
-    width: 2px;
+.deliverables-wrapper {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 22px 28px;
+    background: var(--bg-warm);
+    border: 2px solid var(--cocoa-ink);
+    border-radius: 16px;
+}
+
+.deliverables-header {
+    margin-bottom: 8px;
+}
+
+.deliverables-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.deliv-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 14px;
+    background: var(--bg-card);
+    border: 1.5px solid var(--line-border);
+    border-radius: 10px;
+}
+
+.deliv-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--red-tint);
+    border: 1.5px solid var(--cocoa-ink);
+    color: var(--morandi-red-dark);
+    font-size: 13px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.deliv-item strong {
+    display: block;
+    font-size: 14.5px;
+    color: var(--cocoa-ink);
+}
+
+.deliv-item p {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+
+/* ===== 第二章：角色介紹 ===== */
+.characters {
+    background: var(--bg-warm);
+    border-bottom: 2px solid var(--line-border);
+}
+
+.char-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.char-card {
+    display: flex;
+    gap: 22px;
+    padding: 24px;
+    background: var(--bg-card);
+    border: 2.5px solid var(--cocoa-ink);
+    border-radius: 16px;
+    box-shadow: 5px 5px 0 var(--line-border);
+}
+
+.char-portrait {
+    width: 170px;
+    height: 190px;
+    padding: 10px;
+    border-radius: 14px;
+    border: 2px solid var(--cocoa-ink);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.dibao-bg { background: #ffffff; }
+.pixia-bg { background: var(--red-tint); }
+
+.char-portrait img {
+    width: 100%;
     height: 100%;
-    min-height: 54px;
-    border-left: 2px dashed var(--line-border);
+    object-fit: contain;
+}
+
+.char-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.char-role {
+    display: inline-block;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    border: 1.5px solid var(--cocoa-ink);
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.role-player {
+    background: var(--morandi-yellow);
+    color: var(--cocoa-ink);
+}
+
+.role-guide {
+    background: var(--morandi-red);
+    color: #fff;
+}
+
+.char-header h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.char-desc {
+    margin: 10px 0 14px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.char-traits {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0 0;
+    border-top: 1.5px dashed var(--line-border);
+    font-size: 13px;
+    color: var(--cocoa-ink);
+}
+
+.char-traits li + li {
+    margin-top: 4px;
+}
+
+/* ===== 第三章：遊戲遊玩區 ===== */
+.play-section {
+    min-height: 100vh;
+    padding: 84px 4% 28px;
+    background: #ebe1d1;
+    border-bottom: 2px solid var(--line-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-container {
+    width: 100%;
+    max-width: min(1100px, calc((100vh - 175px) * 16 / 9));
+    margin: 0 auto;
+}
+
+.game-frame {
+    width: 100%;
+    border: 3px solid var(--cocoa-ink);
+    border-radius: 14px 14px 0 0;
+    overflow: hidden;
+    background: var(--bg-card);
+}
+
+.game-frame iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.game-controls-bar {
+    padding: 12px 18px;
+    background: var(--bg-card);
+    border: 3px solid var(--cocoa-ink);
+    border-top: 0;
+    border-radius: 0 0 14px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.controls-guide {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cocoa-ink);
+}
+
+.guide-label {
+    padding: 3px 10px;
+    background: var(--morandi-red);
+    color: #fff;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.key-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+kbd {
+    display: inline-block;
+    padding: 1px 7px;
+    font-family: "Consolas", "Microsoft JhengHei", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--cocoa-ink);
+    background: var(--yellow-tint);
+    border: 1.5px solid var(--cocoa-ink);
+    border-radius: 5px;
+    box-shadow: 0 2px 0 var(--cocoa-ink);
+}
+
+#fullscreen-btn {
+    padding: 7px 16px;
+    background: var(--morandi-yellow);
+    color: var(--cocoa-ink);
+    border: 2px solid var(--cocoa-ink);
+    border-radius: 8px;
+    box-shadow: 0 2px 0 var(--cocoa-ink);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+#fullscreen-btn:hover {
+    transform: translateY(-1px);
+}
+
+.focus-hint {
+    margin: 8px 0 0;
+    text-align: right;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+/* ===== 第四章：四大領域關卡設計 ===== */
+.stages {
+    background: var(--bg-card);
 }
 
 .stage-explorer {
@@ -515,258 +785,6 @@ nav a:hover {
     line-height: 1.65;
 }
 
-/* ===== 角色介紹與專題整合呈現 ===== */
-.characters {
-    background: var(--bg-warm);
-    border-bottom: 2px solid var(--line-border);
-}
-
-.char-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 28px;
-    max-width: 1040px;
-    margin: 0 auto 28px;
-}
-
-.char-card {
-    display: flex;
-    gap: 22px;
-    padding: 24px;
-    background: var(--bg-card);
-    border: 2.5px solid var(--cocoa-ink);
-    border-radius: 16px;
-    box-shadow: 5px 5px 0 var(--line-border);
-}
-
-.char-portrait {
-    width: 170px;
-    height: 190px;
-    padding: 10px;
-    border-radius: 14px;
-    border: 2px solid var(--cocoa-ink);
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.dibao-bg { background: #ffffff; }
-.pixia-bg { background: var(--red-tint); }
-
-.char-portrait img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-.char-info {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.char-role {
-    display: inline-block;
-    padding: 2px 10px;
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 0.5px;
-    border: 1.5px solid var(--cocoa-ink);
-    border-radius: 6px;
-    margin-bottom: 6px;
-}
-
-.role-player {
-    background: var(--morandi-yellow);
-    color: var(--cocoa-ink);
-}
-
-.role-guide {
-    background: var(--morandi-red);
-    color: #fff;
-}
-
-.char-header h3 {
-    margin: 0;
-    font-size: 24px;
-    font-weight: 900;
-}
-
-.char-desc {
-    margin: 10px 0 14px;
-    font-size: 14px;
-    color: var(--text-muted);
-}
-
-.char-traits {
-    list-style: none;
-    margin: 0;
-    padding: 10px 0 0;
-    border-top: 1.5px dashed var(--line-border);
-    font-size: 13px;
-    color: var(--cocoa-ink);
-}
-
-.char-traits li + li {
-    margin-top: 4px;
-}
-
-/* 專題三大成果整合條 */
-.deliverables-strip {
-    max-width: 1040px;
-    margin: 0 auto;
-    padding: 20px 26px;
-    background: var(--bg-card);
-    border: 2px solid var(--cocoa-ink);
-    border-radius: 14px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.deliv-item {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.deliv-num {
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
-    background: var(--yellow-tint);
-    border: 1.5px solid var(--cocoa-ink);
-    color: var(--cocoa-ink);
-    font-size: 13px;
-    font-weight: 900;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-}
-
-.deliv-item strong {
-    display: block;
-    font-size: 14.5px;
-    color: var(--cocoa-ink);
-}
-
-.deliv-item p {
-    margin: 2px 0 0;
-    font-size: 12.5px;
-    color: var(--text-muted);
-}
-
-/* ===== 遊戲遊玩區 ===== */
-.play-section {
-    min-height: 100vh;
-    padding: 84px 4% 24px;
-    background: #ebe1d1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.game-container {
-    width: 100%;
-    max-width: min(1100px, calc((100vh - 175px) * 16 / 9));
-    margin: 0 auto;
-}
-
-.game-frame {
-    width: 100%;
-    border: 3px solid var(--cocoa-ink);
-    border-radius: 14px 14px 0 0;
-    overflow: hidden;
-    background: var(--bg-card);
-}
-
-.game-frame iframe {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border: 0;
-}
-
-.game-controls-bar {
-    padding: 12px 18px;
-    background: var(--bg-card);
-    border: 3px solid var(--cocoa-ink);
-    border-top: 0;
-    border-radius: 0 0 14px 14px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    flex-wrap: wrap;
-}
-
-.controls-guide {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--cocoa-ink);
-}
-
-.guide-label {
-    padding: 3px 10px;
-    background: var(--morandi-red);
-    color: #fff;
-    border-radius: 6px;
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.key-group {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-}
-
-kbd {
-    display: inline-block;
-    padding: 1px 7px;
-    font-family: "Consolas", "Microsoft JhengHei", sans-serif;
-    font-size: 12px;
-    font-weight: 800;
-    color: var(--cocoa-ink);
-    background: var(--yellow-tint);
-    border: 1.5px solid var(--cocoa-ink);
-    border-radius: 5px;
-    box-shadow: 0 2px 0 var(--cocoa-ink);
-}
-
-#fullscreen-btn {
-    padding: 7px 16px;
-    background: var(--morandi-yellow);
-    color: var(--cocoa-ink);
-    border: 2px solid var(--cocoa-ink);
-    border-radius: 8px;
-    box-shadow: 0 2px 0 var(--cocoa-ink);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 900;
-    cursor: pointer;
-    transition: transform 0.15s ease;
-}
-
-#fullscreen-btn:hover {
-    transform: translateY(-1px);
-}
-
-.focus-hint {
-    margin: 8px 0 0;
-    text-align: right;
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--text-muted);
-}
-
 /* ===== 頁尾 ===== */
 footer {
     min-height: 80px;
@@ -775,7 +793,7 @@ footer {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    background: var(--bg-card);
+    background: var(--bg-warm);
     border-top: 2px solid var(--line-border);
 }
 
@@ -799,25 +817,14 @@ footer p {
     .window-panel {
         max-width: 100%;
     }
-    .intro-banner {
-        grid-template-columns: 1fr;
-    }
-    .intro-divider {
-        width: 100%;
-        height: 2px;
-        min-height: 0;
-        border-left: 0;
-        border-top: 2px dashed var(--line-border);
-    }
+    .motivation-grid,
+    .deliverables-strip,
+    .char-grid,
     .stage-explorer {
         grid-template-columns: 1fr;
     }
     .stage-tab.active {
         transform: none;
-    }
-    .char-grid,
-    .deliverables-strip {
-        grid-template-columns: 1fr;
     }
 }
 
