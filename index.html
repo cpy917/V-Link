@@ -31,88 +31,80 @@
                     <a class="primary-btn" href="#play">立即啟動遊戲 →</a>
                     <a class="secondary-btn" href="#about">了解遊戲內容</a>
                 </div>
-                <p class="platform-badge">💻 本作品為電腦桌機版網頁遊戲，請使用鍵盤操作遊玩</p>
+                <p class="platform-badge">※ 本作品為電腦桌機版網頁遊戲，需使用實體鍵盤操作</p>
             </div>
 
-            <!-- 右側：莫蘭迪黃紅視窗風格的四大領域 Icon 面板 -->
+            <!-- 右側改為「遊戲特色亮點」（不再與下方的四大領域重複） -->
             <div class="window-panel">
                 <div class="window-topbar">
                     <div class="window-dots">
                         <span></span><span></span><span></span>
                     </div>
-                    <span class="window-title">DEDM_MODULES // 四大核心領域</span>
+                    <span class="window-title">GAME_OVERVIEW // 遊戲特色一覽</span>
                 </div>
                 <div class="window-body">
-                    <div class="module-card">
-                        <div class="mod-icon icon-code">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                    <div class="feature-row">
+                        <div class="feat-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
                         </div>
-                        <div class="mod-text">
-                            <span class="mod-num">01</span>
-                            <strong>程式邏輯</strong>
-                            <p>網頁語法與互動觸發</p>
-                        </div>
-                    </div>
-
-                    <div class="module-card">
-                        <div class="mod-icon icon-design">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><circle cx="11" cy="11" r="2"></circle></svg>
-                        </div>
-                        <div class="mod-text">
-                            <span class="mod-num">02</span>
-                            <strong>視覺設計</strong>
-                            <p>影像調色與介面美學</p>
+                        <div class="feat-text">
+                            <strong>2D 橫向卷軸探索</strong>
+                            <p>自由穿梭於系館走廊、攝影棚與電腦教室之間尋找線索</p>
                         </div>
                     </div>
 
-                    <div class="module-card">
-                        <div class="mod-icon icon-manage">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                    <div class="feature-row">
+                        <div class="feat-icon icon-red">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
                         </div>
-                        <div class="mod-text">
-                            <span class="mod-num">03</span>
-                            <strong>專案管理</strong>
-                            <p>團隊分工與進度協調</p>
+                        <div class="feat-text">
+                            <strong>模擬工具實作解謎</strong>
+                            <p>親手操作修圖調色面板、網頁語法編輯器與分工排程表</p>
                         </div>
                     </div>
 
-                    <div class="module-card">
-                        <div class="mod-icon icon-edu">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                    <div class="feature-row">
+                        <div class="feat-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
                         </div>
-                        <div class="mod-text">
-                            <span class="mod-num">04</span>
-                            <strong>數位教育</strong>
-                            <p>教學設計與學習引導</p>
+                        <div class="feat-text">
+                            <strong>雙角色劇情引導</strong>
+                            <p>透過對話互動與任務面板提示，循序漸進完成關卡成就</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 遊戲介紹（左右分欄排版） -->
+        <!-- 遊戲介紹（重整左右因果邏輯，視覺上用連接箭頭串起） -->
         <section class="about section" id="about">
-            <div class="about-header-grid">
-                <div class="about-lead">
-                    <span class="section-eyebrow">ABOUT THE GAME</span>
-                    <h2>用互動實作，打開數位學習的四個視角</h2>
-                    <p class="lead-sub">
-                        許多人聽到「數位學習設計與管理學系」，往往不確定我們究竟在學什麼。
+            <div class="section-heading">
+                <span class="section-eyebrow">ABOUT THE GAME</span>
+                <h2>關於《V-Link 數位系》</h2>
+            </div>
+
+            <!-- 左右關聯明確的「設計初衷 → 遊戲體驗」對照框 -->
+            <div class="concept-bridge">
+                <div class="bridge-box">
+                    <span class="bridge-label">設計初衷 // WHY</span>
+                    <h3>打破對「數位系」的抽象印象</h3>
+                    <p>
+                        許多人聽到「數位學習設計與管理學系」，往往不確定我們究竟在學什麼。與其用生硬的文字簡介說明，我們決定把系上課程變成可以親自走進去體驗的遊戲關卡。
                     </p>
                 </div>
 
-                <div class="about-points">
-                    <div class="point-item">
-                        <span class="point-tag">01 情境化關卡</span>
-                        <p>將系上的核心課程轉化為攝影棚、電腦教室與會議室等具象場景，讓玩家不再只是被動閱讀文字簡介，而是親自進入關卡探索。</p>
-                    </div>
-                    <div class="point-item">
-                        <span class="point-tag">02 模擬實作解謎</span>
-                        <p>透過調整影像參數、排錯網頁程式碼、規劃團隊分工表與設計教學流程，在動手解題的過程中體驗四大領域如何彼此連結。</p>
-                    </div>
+                <div class="bridge-arrow" aria-hidden="true">→</div>
+
+                <div class="bridge-box">
+                    <span class="bridge-label">核心體驗 // HOW</span>
+                    <h3>在情境任務中動手解決問題</h3>
+                    <p>
+                        玩家將進入攝影棚、電腦教室與會議室等主題場景，透過調查線索、調整影像參數、排錯程式碼與規劃團隊分工，在解謎過程中自然理解四大領域的運作方式。
+                    </p>
                 </div>
             </div>
 
+            <!-- 四大領域詳細卡片 -->
             <div class="topic-grid">
                 <article class="topic-card">
                     <div class="card-head">
@@ -125,7 +117,7 @@
                 <article class="topic-card">
                     <div class="card-head">
                         <span class="topic-num">02 / DESIGN</span>
-                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l-.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                        <svg class="card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
                     </div>
                     <h3>設計</h3>
                     <p>在攝影棚與後製面板中調整曝光、對比與色調，體驗視覺傳達與使用者體驗的設計思維。</p>
@@ -224,7 +216,7 @@
                     </div>
                     <button type="button" id="fullscreen-btn">全螢幕遊玩 ⛶</button>
                 </div>
-                <p class="focus-hint">💻 建議使用電腦（Windows / Mac）瀏覽器遊玩；進入後請先用滑鼠點擊一次遊戲畫面以啟用鍵盤操作。</p>
+                <p class="focus-hint">※ 建議使用電腦（Windows / Mac）瀏覽器遊玩；進入後請先用滑鼠點擊一次遊戲畫面以啟用鍵盤操作。</p>
             </div>
         </section>
     </main>
